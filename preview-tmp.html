@@ -2,10 +2,12 @@
 <html lang="ko">
 <head><meta charset="utf-8"><title>preview (tmp)</title>
 <style>
- html,body{margin:0;height:100%;background:#20242c}
+ html,body{margin:0;background:#20242c;font:12px system-ui,sans-serif}
+ #bar{position:fixed;right:8px;top:8px;z-index:9;background:#000c;color:#9f9;padding:5px 9px;border-radius:6px;font-variant-numeric:tabular-nums}
  iframe{border:0;background:#fff;display:block}
 </style></head>
 <body>
+<div id="bar">waiting</div>
 <iframe id="f" title="preview"></iframe>
 <script>
 const q = new URLSearchParams(location.search);
@@ -15,6 +17,24 @@ f.src = './index.html?t=' + Date.now();
 f.style.width = w + 'px';
 f.style.height = h + 'px';
 if (w <= 500) f.style.borderRadius = '18px';
+const bar = document.getElementById('bar');
+const errs = [];
+function upd() {
+  bar.textContent = 'errs: ' + errs.length + (errs.length ? ' | ' + errs[0].slice(0, 140) : '');
+  bar.style.color = errs.length ? '#f88' : '#9f9';
+}
+f.addEventListener('load', () => {
+  try {
+    const cw = f.contentWindow;
+    if (typeof cw.render !== 'function') errs.push('app script did not run (render missing)');
+    cw.addEventListener('error', e => { errs.push('error: ' + e.message + ' @' + e.lineno); upd(); });
+    cw.addEventListener('unhandledrejection', e => { errs.push('reject: ' + e.reason); upd(); });
+    const ce = cw.console.error.bind(cw.console);
+    cw.console.error = function () { errs.push('console.error: ' + [].slice.call(arguments).join(' ')); upd(); ce.apply(null, arguments); };
+  } catch (e) { errs.push('hook failed: ' + e.message); }
+  upd();
+});
+upd();
 </script>
 </body>
 </html>
