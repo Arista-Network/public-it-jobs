@@ -261,8 +261,8 @@ footer{color:#9aa1ad;font-size:11.4px;padding:0 22px 34px;max-width:1640px;margi
   <div class="stats">
     <div class="stat"><b>1693</b><span>전체 공고</span></div>
     <div class="stat"><b>24</b><span>공공·금융기관</span></div>
-    <div class="stat"><b>451</b><span>이번 주 마감</span></div>
-    <div class="stat"><b>337</b><span>상시·채용시</span></div>
+    <div class="stat"><b id="statSoon">451</b><span>이번 주 마감</span></div>
+    <div class="stat"><b id="statAlways">337</b><span>상시·채용시</span></div>
     <div class="stat"><b>195</b><span>코테 없음(서류·면접)</span></div>
     <div class="stat"><b>22</b><span>재택·하이브리드</span></div>
   </div>
@@ -297,7 +297,7 @@ footer{color:#9aa1ad;font-size:11.4px;padding:0 22px 34px;max-width:1640px;margi
         <label class="ck"><input type="checkbox" id="payOnly"><span>연봉·초봉 명시된 공고만</span><em>37</em></label>
         <label class="ck"><input type="checkbox" id="pubOnly"><span>공공·금융기관만</span><em>24</em></label>
         <label class="ck"><input type="checkbox" id="starOnly"><span>★ 관심 공고만</span><em>0</em></label>
-        <label class="ck"><input type="checkbox" id="hideClosed" checked><span>마감 지난 공고 숨기기</span><em>1682</em></label>
+        <label class="ck"><input type="checkbox" id="hideClosed" checked><span>마감 지난 공고 숨기기</span><em id="openCnt">1682</em></label>
       </div></div>
   </aside>
   <main>
@@ -753,6 +753,15 @@ function afterRender(){
     const cb=l.querySelector('input[type=checkbox]'); if(!cb||cb.id==='hideClosed')return;
     l.classList.toggle('on',cb.checked);
   });
+  // 머리 통계·'마감 지난 공고 숨기기' 건수도 오늘 날짜 기준으로 다시 센다(빌드값 고정 금지)
+  let nOpen=0, nSoon=0, nAlways=0;
+  for(const j of JOBS){const d=ddayOf(j);
+    if(d===null||d>=0)nOpen++;
+    if(j.dl_type==='상시')nAlways++;
+    if(d!==null&&d>=0&&d<=7)nSoon++;}
+  const oc=$id('openCnt'); if(oc)oc.textContent=nOpen.toLocaleString();
+  const s1=$id('statSoon'); if(s1)s1.textContent=nSoon.toLocaleString();
+  const s2=$id('statAlways'); if(s2)s2.textContent=nAlways.toLocaleString();
 }
 function openSheet(){
   draft=cloneState(state);
