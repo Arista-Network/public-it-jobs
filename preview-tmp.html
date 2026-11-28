@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><title>preview (tmp)</title>
+<style>
+ html,body{margin:0;height:100%;background:#20242c}
+ iframe{border:0;background:#fff;display:block}
+</style></head>
+<body>
+<iframe id="f" src="./index.html" title="preview"></iframe>
+<script>
+const q = new URLSearchParams(location.search);
+const w = +(q.get('w') || 390), h = +(q.get('h') || 844);
+const f = document.getElementById('f');
+f.style.width = w + 'px';
+f.style.height = h + 'px';
+if (w <= 500) f.style.borderRadius = '18px';
+</script>
+</body>
+</html>
