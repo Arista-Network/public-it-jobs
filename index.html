@@ -625,7 +625,7 @@ const DL_SOON='오늘·이번 주 마감';
 let lastSig='', listLimit=99999, lastShown=0, lastTotal=0, draft=null;
 const $id=id=>document.getElementById(id);
 function isMobile(){return window.matchMedia('(max-width:768px)').matches;}
-function mobileBatch(){return isMobile()?40:99999;}
+function mobileBatch(){return isMobile()?40:200;}
 function cloneState(S){const o={};for(const k in S){o[k]=(S[k] instanceof Set)?new Set(S[k]):S[k];}return o;}
 function baseState(){return {q:'',cats:new Set(),roles:new Set(),regions:new Set(),edus:new Set(),langs:new Set(),certs:new Set(),
   emps:new Set(),cars:new Set(),modes:new Set(),langStatus:'',certStatus:'',stage:'',dl:'',
