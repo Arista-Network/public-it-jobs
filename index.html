@@ -741,11 +741,14 @@ function renderSheet(){
     el.classList.toggle('zero',n===0&&!on);
     const em=el.querySelector('em'); if(em)em.textContent=n;
   });
+  const cPay=JOBS.filter(j=>j.has_pay&&pass(j,'payOnly',draft)).length;
+  const cPub=JOBS.filter(j=>PUB.has(j.category)&&pass(j,'pubOnly',draft)).length;
+  const cStar=JOBS.filter(j=>stars.has(j.id)&&pass(j,'starOnly',draft)).length;
   document.querySelectorAll('#sheetBody [data-tg]').forEach(el=>{
     const k=el.dataset.tg;
     el.classList.toggle('on',!!draft[k]);
-    const km={payOnly:'_payOnly',pubOnly:'_pubOnly',starOnly:'_starOnly',hideClosed:'_closed'}[k];
-    const em=el.querySelector('em'); if(em&&km)em.textContent=c[km]||0;
+    const n={payOnly:cPay,pubOnly:cPub,starOnly:cStar,hideClosed:c._closed}[k];
+    const em=el.querySelector('em'); if(em&&n!==undefined)em.textContent=n;
   });
   const n=matchCount(draft);
   const ap=$id('sheetApply'); if(ap)ap.textContent='적용하기 ('+n.toLocaleString()+'건 보기)';
@@ -787,6 +790,8 @@ const qDesk=$id('q'), qMob=$id('mq');
 function setQuery(v,src){state.q=v.trim();[qDesk,qMob].forEach(el=>{if(el&&el!==src)el.value=v;});render();}
 if(qDesk)qDesk.addEventListener('input',e=>setQuery(e.target.value,e.target));
 if(qMob)qMob.addEventListener('input',e=>setQuery(e.target.value,e.target));
+let wasMobile=isMobile();
+window.addEventListener('resize',()=>{const m=isMobile();if(m!==wasMobile){wasMobile=m;listLimit=mobileBatch();render();}});
 render();
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(()=>{});});}</script>
