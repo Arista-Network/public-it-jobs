@@ -6,11 +6,12 @@
  iframe{border:0;background:#fff;display:block}
 </style></head>
 <body>
-<iframe id="f" src="./index.html" title="preview"></iframe>
+<iframe id="f" title="preview"></iframe>
 <script>
 const q = new URLSearchParams(location.search);
 const w = +(q.get('w') || 390), h = +(q.get('h') || 844);
 const f = document.getElementById('f');
+f.src = './index.html?t=' + Date.now();
 f.style.width = w + 'px';
 f.style.height = h + 'px';
 if (w <= 500) f.style.borderRadius = '18px';
