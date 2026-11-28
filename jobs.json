@@ -5,6 +5,7 @@
 "category": "대기업·IT기업",
 "roles": [
 "시스템·서버",
+"정보보안",
 "백엔드",
 "데이터·AI",
 "DB·DBA"
@@ -15,19 +16,29 @@
 "충북"
 ],
 "edu": "학사 이상",
-"lang": "무관",
-"lang_tests": [],
-"lang_req": [],
+"lang": "필수",
+"lang_tests": [
+"TOEIC",
+"토익스피킹",
+"OPIc",
+"기타 어학"
+],
+"lang_req": [
+"TOEIC",
+"토익스피킹",
+"OPIc",
+"기타 어학"
+],
 "lang_pref": [],
-"lang_ev": "",
+"lang_ev": "통요건 : ㆍ신입의 경우, 기준 이상의 공인외국어 성적 보유자(기준 : TOEIC 700 / TOEIC Speaking IM3",
 "certs": [],
 "cert_req": [],
 "cert_pref": [],
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "전형절차 서류 전형 2차 면접 최종 합격 1차 면접 종합심사/처우협의 접수기간 및 방법 접수 기간 2026. 10. 30(금)",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -89,9 +100,9 @@
 "title": "[SK네트웍스서비스] 2026년 11월 Solution 영업 사원 채용",
 "category": "대기업·IT기업",
 "roles": [
-"네트워크",
-"백엔드",
-"데이터·AI"
+"인프라",
+"시스템·서버",
+"네트워크"
 ],
 "employment_type": "정규직",
 "career": "무관",
@@ -99,19 +110,23 @@
 "서울"
 ],
 "edu": "학사 이상",
-"lang": "무관",
-"lang_tests": [],
+"lang": "우대",
+"lang_tests": [
+"기타 어학"
+],
 "lang_req": [],
-"lang_pref": [],
-"lang_ev": "",
+"lang_pref": [
+"기타 어학"
+],
+"lang_ev": "비즈니스 영어 가능자 - IT 관련 시장(업계) 동향 지식 보유자 - 비즈니스 기획 경험자 우대",
 "certs": [],
 "cert_req": [],
 "cert_pref": [],
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "채용절차 접수기간 : 2026-11-10 09시 ~ 2026-11-27 24시 제출서류 : 자사양식 이력서 접수방법 : 홈페이",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -133,9 +148,13 @@
 "category": "대기업·IT기업",
 "roles": [
 "인프라",
+"네트워크",
 "정보보안",
+"클라우드",
+"DevOps",
 "백엔드",
-"데이터·AI"
+"프론트엔드",
+"DB·DBA"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -154,12 +173,12 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "전형절차 ㆍ1차 서류 심사 : 2026.11.30(월) ~ 2026.12.02(수) ㆍ2차 면접 심사 : 1차 합격자에 한해 ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "(성과에 따른 차등) 지급 근무제도 ㆍ시차 출퇴근제 휴무·휴가 ㆍ연차, 경조휴가 보상 제도",
 "dl_type": "마감일",
 "deadline": "2026-11-27",
 "sources": [
@@ -433,8 +452,8 @@
 "category": "대기업·IT기업",
 "roles": [
 "시스템·서버",
-"백엔드",
-"데이터·AI"
+"클라우드",
+"백엔드"
 ],
 "employment_type": "정규직",
 "career": "무관",
@@ -442,19 +461,23 @@
 "경기"
 ],
 "edu": "전문학사 이상",
-"lang": "무관",
-"lang_tests": [],
+"lang": "우대",
+"lang_tests": [
+"기타 어학"
+],
 "lang_req": [],
-"lang_pref": [],
-"lang_ev": "",
+"lang_pref": [
+"기타 어학"
+],
+"lang_ev": "일본어 가능자 우대 - SAP ERP 사용 경험자 우대 - MS Office, Teams 활용 능력 우수자 경기도",
 "certs": [],
 "cert_req": [],
 "cert_pref": [],
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "전형절차 [합격자 발표] ㆍ1차: 서류전형(※일어 가능자에 한하여 일문 입사지원서 작성) ㆍ2차: 면접전형(※서류전형 합격자에",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -476,8 +499,7 @@
 "category": "대기업·IT기업",
 "roles": [
 "정보보안",
-"백엔드",
-"데이터·AI"
+"전산일반·IT운영"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -496,12 +518,12 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "미확인",
+"stage_ev": "",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "orking Day (오후 5시 퇴근) • 유연근무제 운영 [셔틀버스 지원] • 디지털미디어시티역 ↔",
 "dl_type": "마감일",
 "deadline": "2026-11-28",
 "sources": [
@@ -519,7 +541,8 @@
 "category": "대기업·IT기업",
 "roles": [
 "백엔드",
-"데이터·AI"
+"DB·DBA",
+"전산일반·IT운영"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -538,12 +561,12 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "미확인",
+"stage_ev": "",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "orking Day (오후 5시 퇴근) • 유연근무제 운영 [셔틀버스 지원] • 디지털미디어시티역 ↔",
 "dl_type": "마감일",
 "deadline": "2026-11-28",
 "sources": [
@@ -561,6 +584,7 @@
 "category": "대기업·IT기업",
 "roles": [
 "백엔드",
+"프론트엔드",
 "데이터·AI"
 ],
 "employment_type": "정규직",
@@ -580,8 +604,8 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "채용절차 및 기타 지원 유의사항 [채용절차] • 서류전형 → 실무면접 → 임원면접 → 처우협의 → 최종합격 ※ 필요 시 전형 ",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -775,7 +799,6 @@
 "시스템·서버",
 "네트워크",
 "백엔드",
-"데이터·AI",
 "DB·DBA"
 ],
 "employment_type": "정규직",
@@ -795,8 +818,8 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "미확인",
+"stage_ev": "",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -820,8 +843,6 @@
 "인프라",
 "시스템·서버",
 "네트워크",
-"백엔드",
-"데이터·AI",
 "DB·DBA"
 ],
 "employment_type": "정규직",
@@ -841,8 +862,8 @@
 "cert_ev": "",
 "has_pay": false,
 "pay_text": "",
-"stage": "필기·인적성(기타)",
-"stage_ev": "기업홈 공고 등록 후보자 관리 인재풀 공고 요청(후불형) 인적성 · 평가도구 채용상품 사람인 비즈니스 전체메뉴 채용정보 지역별",
+"stage": "미확인",
+"stage_ev": "",
 "remote": false,
 "flex": false,
 "remote_ev": "",
