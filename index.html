@@ -848,7 +848,12 @@ function renderMyFilters(){
     +'<button type="button" class="x" data-mydel="'+i+'" aria-label="'+esc(f.name)+' 삭제">×</button></span>').join('');
   const q=$id('quick');
   if(q){q.querySelectorAll('[data-my]').forEach(e=>e.remove());
-    list.forEach((f,i)=>{const b=document.createElement('button');b.type='button';b.className='mchip';b.dataset.my=i;b.textContent=f.name;q.appendChild(b);});}
+    /* '전체' 칩 바로 뒤에 둔다(맨 뒤에 붙이면 가로 스크롤에 묻혀 안 보인다). */
+    const anchor=q.querySelector('[data-clear]');
+    const ref=anchor?anchor.nextSibling:null;
+    list.forEach((f,i)=>{const b=document.createElement('button');b.type='button';b.className='mchip';b.dataset.my=i;
+      b.textContent=f.name;
+      if(anchor)q.insertBefore(b,ref); else q.appendChild(b);});}
   const p=$id('presets');
   if(p){p.querySelectorAll('[data-my]').forEach(e=>e.remove());
     list.forEach((f,i)=>{const b=document.createElement('button');b.type='button';b.className='preset mine';b.dataset.my=i;b.textContent=f.name;p.appendChild(b);});}
