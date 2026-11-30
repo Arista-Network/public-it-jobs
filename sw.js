@@ -1,9 +1,9 @@
-/* 공공·IT 채용 허브 — 최소 서비스워커 (네트워크 우선, 오프라인 시 마지막 사본) */
-const CACHE = 'jobhub-v9';
+/* 공채집(GONGCHAEJIP) — 최소 서비스워커 (네트워크 우선, 오프라인 시 마지막 사본) */
+const CACHE = 'gongchaejip-v10';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    // 이전 버전 캐시(jobhub-v7 등)는 지운다 — 오래된 index.html이 남지 않게.
+    // 이전 버전 캐시(jobhub-v9 등)는 지운다 — 오래된 index.html이 남지 않게.
     const keys = await caches.keys();
     await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
     await self.clients.claim();
