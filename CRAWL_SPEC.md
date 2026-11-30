@@ -1,12 +1,12 @@
-# 공공·IT 채용 허브 — 수집·판정 기준서 (CRAWL_SPEC v8)
+# 공공·IT 채용 허브 — 수집·판정 기준서 (CRAWL_SPEC v9)
 
 이 문서는 `job-hub/`의 공고를 **어디서, 어떻게 모으고, 무엇을 남기고 무엇을 버리며, 각 항목을 어떤 근거로 판정하는지**를 정한다.
 화면(`index.html`)과 데이터(`jobs.json`)는 이 기준으로만 만들어진다. 기준을 바꾸면 `work/v5lib.py` → `work/build_v5.py` → `CRAWL_SPEC.md` 순서로 고친다.
 
-- 최종 갱신: 2026-11-28 (v8 — 영어 커트라인(점수·등급) 필터·카드 표시 · 모바일 필터 시트 제목/✕ 고정)
+- 최종 갱신: 2026-11-30 (v9 — 수집 플랫폼 확장: 점핏·인디스워크·리멤버·직행·인크루트·커리어·슈퍼루키·랠릿·피플앤잡·링크드인 추가, 차단·중단 플랫폼 판정 기록)
 - 직전: v7(복합 공고 타 직무 요건 오탐 수정·복리후생) · v6(선택 상태 강조·마감 실시간 판정·조기 마감 제외) · v5(비IT 잡음 제거·전형/근무형태)`
 - 실행 스크립트: `job-hub/update_daily.py`
-- 이날 결과: 원본 1,917건 → 비IT 등 209건 + 마감 15건 제외 → **최종 1,693건** (어학 필수 6건 · 커트라인 3건 · 복리후생 태그 141건)
+- 이번 결과: 원본 7,352건 → 비IT 등 281건 + 마감 15건 제외 → **최종 5,462건** (수집 플랫폼 16곳 · 복합 출처 공고 523건)
 
 ---
 
@@ -22,10 +22,38 @@
 | 링커리어 | `https://linkareer.com/list/recruit` (`__NEXT_DATA__`) | `work/linkareer.py` | `work/linkareer.json` | JSON-LD로 학력 요건 제공 |
 | 나라일터 | `https://www.gojobs.go.kr` 검색 | `work/gojobs.py` | `work/gojobs.json` | 공무원·공공기관 개방형직위 |
 | 자소설닷컴 | `https://jasoseol.com/recruit` | (정적 수집 불가) | `work/jasoseol.json` | **Cloudflare 차단으로 스크립트 수집 불가(2026-11-28 확인). 마지막 수집본을 유지**하고, 필요할 때 브라우저로 갱신 |
+| 점핏 | `GET https://jumpit-api.saramin.co.kr/api/positions?sort=reg_dt&page=N` (16건/쪽, 46쪽) | `work/jumpit.py` | `work/jumpit.json` | 로그인 없이 열린 공개 API. 직군·기술스택·경력·지역·마감일 제공 |
+| 인디스워크 | `GET https://inthiswork.com/wp-json/wp/v2/posts?tags=191700187&categories=191700167,191700168&categories_exclude=191700169` | `work/inthiswork.py` | `work/inthiswork.json` | 워드프레스 공개 REST API. 'IT개발' 태그 + 신입/인턴·주니어경력 카테고리, 마감/비공개 제외. 본문에 직무기술서 포함 |
+| 리멤버 | `POST https://career-api.rememberapp.co.kr/job_postings/search` `{"search":{"keywords":["개발"]},"page":N}` | `work/remember.py` | `work/remember.json` | 공개 검색 API(20건/쪽). **짧은 시간에 많이 부르면 429** → 키워드당 2쪽만 받고 누적 저장 |
+| 직행 | `GET https://api.zighang.com/api/recruitments?keyword=개발&size=100&page=N` | `work/zighang.py` | `work/zighang.json` | 메타 검색(여러 제휴 사이트 수집). IT 대분류(`IT_개발`·`AI_데이터` 등)만 남김. 마감 없는 180일 초과 공고 제외 |
+| 인크루트 | `GET https://job.incruit.com/jobdb_list/searchjob.asp?kw=개발&type=all&page=N&articlecount=60` | `work/incruit.py` | `work/incruit.json` | 서버 렌더 검색 결과(EUC-KR, 60건/쪽). 키워드당 3쪽 |
+| 커리어 | `POST https://job.career.co.kr/search/auto_jobs` `keyword=개발&page=1&pagesize=50` | `work/career.py` | `work/career.json` | 공개 검색 JSON API |
+| 슈퍼루키 | `GET https://www.superookie.com/api/jobs/search?access_token=<페이지에 박힌 공개 토큰>&q=개발` | `work/superookie.py` | `work/superookie.json` | 공개 토큰은 `/jobs` HTML의 `loadNext(...)`에서 매 실행 추출. 응답이 4MB/쪽이라 키워드당 2쪽 + 누적 저장 |
+| 랠릿 | `GET https://www.rallit.com/positions?pageNumber=N` (`__NEXT_DATA__`) | `work/rallit.py` | `work/rallit.json` | IT 스타트업 전문. 20건/쪽, 전체 429건 수집 |
+| 피플앤잡 | `GET https://www.peoplenjob.com/jobs?page=N` | `work/peoplenjob.py` | `work/peoplenjob.json` | 헤드헌팅 공고. 30건/쪽, 최신 15쪽(450건)까지 |
+| 링크드인 | `GET https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=개발자&location=South Korea&start=N` | `work/linkedin.py` | `work/linkedin.json` | 공개 게스트 목록(10건/쪽). **연속 요청은 429** → 12초 간격, 키워드당 2쪽. 한국 위치만 남김 |
+| 추가 플랫폼 공통 | — | `build_v5.py`의 `EXTRA_SOURCES` | — | 위 10곳은 `idx·title·org·region·due·emp·career·edu·cat·detail·url` 공통 스키마로 저장하고, 빌드에서 기존과 같은 §3·§4 규칙을 적용 |
 | 상세 본문 | 각 공고 상세 페이지 | `work/fetch_details.py` | `work/detail_cache.json` | 캐시에 없는 공고만 새로 받는다(증분) |
 
 - 로그인·유료·회원 전용 페이지는 수집하지 않는다. 공개된 목록/상세만 사용한다.
 - 모든 수집은 하루 1회. 같은 날 다시 돌려도 결과 파일은 덮어쓰기만 하고 중복이 쌓이지 않는다.
+
+## 1-1. 수집 불가·중단 플랫폼 (2026-11-30 판정)
+
+로그인 없이 공개 공고를 받을 수 있는지만 확인하고, 막힌 곳은 우회하지 않는다.
+
+| 플랫폼 | 결과 | 근거 |
+|---|---|---|
+| 블라인드 하이어 | **서비스 종료** | `blindhire.co.kr` DNS 없음(도메인 소멸). 2025-03-26 기업 고객 대상 종료 공지, 2025-05 완전 종료(연합뉴스 2025-03-30) |
+| 프로그래머스 채용 | **서비스 종료** | `programmers.co.kr/job` 404(사이트 자체는 운영). 그렙이 2025년 채용 서비스 종료(전자신문 2025-06-01) |
+| 캐치(CATCH) | Cloudflare 차단 | `www.catch.co.kr`·`m.catch.co.kr` 403 "Just a moment...", `api.catch.co.kr` 접속 불가(타임아웃) |
+| 잡플래닛 채용 | Cloudflare 차단 | `www.jobplanet.co.kr/job`·`/api/v5/jobs` 모두 403 "Just a moment..." |
+| 로켓펀치 | Cloudflare 차단 | `www.rocketpunch.com`·`/api/job/search` 모두 403 "Just a moment..." |
+| 클린아이 잡플러스 | 접속 불가(환경 차단) | `jobplus.cleaneye.go.kr`가 로컬 hosts에서 127.0.0.1로 잡혀 있고 `cleaneye.go.kr`도 접속 타임아웃 |
+| 고용24/워크넷 | 공개 API 미확인 | 검색 결과가 스크립트로 그려지고 공개 JSON 엔드포인트가 없다. OpenAPI는 인증키 필요 |
+| 디스콰이엇 | 채용 공고 없음 | 스타트업 커뮤니티로 `/jobs`가 홈으로 리다이렉트, 공개 채용 목록 없음 |
+
+> 대신 캐치·로켓펀치·고용24·게임잡 등에 올라온 공고 일부는 **직행(제휴 수집)** 을 통해 들어온다. 2026-11-30 수집분의 직행 출처 비중: 잡코리아 860 · 직행 488 · 사람인 323 · 원티드 205 · 리멤버 194 · 점핏 102 · 인크루트 101 · 캐치 75 · 링커리어 52 · 고용24 41 · 게임잡 24.
 
 ## 2. 실행 절차 (`update_daily.py`)
 
@@ -36,7 +64,7 @@ python3 update_daily.py --skip-crawl # 수집 생략, 기존 수집물로 재빌
 python3 update_daily.py --push       # 위 과정 후 GitHub Pages 저장소에 커밋·푸시
 ```
 
-1. **수집** `alio_full` → `alio_fullpage` → `saramin` → `jobkorea2` → `wanted` → `linkareer` → `gojobs`
+1. **수집** `alio_full` → `alio_fullpage` → `saramin` → `jobkorea2` → `wanted` → `linkareer` → `gojobs` → `jumpit` → `inthiswork` → `remember` → `zighang` → `incruit` → `career` → `superookie` → `rallit` → `peoplenjob` → `linkedin`
 2. **상세 본문** `fetch_details.py` (사람인·잡코리아·원티드·링커리어, 캐시 증분)
 3. **마감일 확인** `verify_deadlines.py` — 사람인 목록의 상대 표기(`오늘마감`·`내일마감`) 공고만 상세 페이지의 `마감일:YYYY-MM-DD` 메타로 확정(보통 20건 미만). 수집을 건너뛰어도 실행된다.
 4. **집계** `build_v5.py` → `jobs.json` (+ 제외 내역 `work/excluded_v5.json`)
@@ -297,6 +325,10 @@ LD_LIBRARY_PATH=/workspace/.libs/usr/lib/x86_64-linux-gnu python3 verify_quant_f
 7. **복합 공고에서 IT 행을 특정하지 못한 22건은 조건을 비워 두었다.** 목록 메타(학력·지역)만 남으므로, 원문에서 직접 확인해야 한다.
 8. **영어 커트라인이 적힌 공고는 적다(3건).** IT 경력 수시채용은 영어 요건을 숫자로 적지 않는 경우가 많고, 공공기관 공채(토익 700 기준표)는 잡알리오 본문에 있으나 IT 직무로 걸러지는 경우가 드물다. 커트라인 구간은 데이터에 나타날 때마다 자동으로 생기고, 없는 구간은 0으로 뒤에 남는다.
 9. 복합 공고 판정은 `[자격요건]` 같은 묶음 머리글이 2개 이상일 때만 동작한다. 머리글 없이 표만 있는 공고는 기존처럼 본문 전체로 판정하므로, 드물게 타 직무 요건이 섞일 수 있다.
+10. **새 플랫폼은 요청 한도 때문에 하루에 일부만 받는다.** 리멤버는 429(Retry-After 수 분) 때문에 키워드당 2쪽(40건)만 받고 `remember.json`에 누적하며, 슈퍼루키는 응답이 4MB/쪽이라 키워드당 2쪽 + 누적한다. 링크드인은 게스트 API가 연속 요청을 429로 막아 12초 간격으로 키워드당 2쪽(20건)만 받는다. 인크루트·커리어·직행은 키워드당 3~5쪽까지 받는다.
+11. **목록 메타만 있는 플랫폼은 상세 요건이 비어 있다.** 점핏·랠릿·링크드인·인크루트·커리어·피플앤잡은 목록 정보(직군·경력·지역·마감)만 받으므로 학력·어학·전형·복리후생이 `상세 미제공`/`무관`/`미확인`으로 남는다. 인디스워크·리멤버·슈퍼루키·직행(제휴 원문)은 본문이 있어 요건이 채워진다.
+12. **직행은 메타 검색이라 중복이 많다.** 같은 공고가 잡코리아·사람인·원티드 등에 함께 있으면 §6 병합으로 `sources`에 출처가 모인다(2026-11-30 복합 출처 523건). 제목이 크게 다르면 별도 카드로 남는다.
+13. 마감일이 없는 상시 공고는 오래된 것도 남는다. 직행은 등록 180일 초과 + 마감일 없음만 버리고, 다른 플랫폼은 상시 표기를 그대로 쓴다.
 
 ## 11. 모바일 필터 시트 — 제목·✕는 고정, 목록만 스크롤 (v8)
 

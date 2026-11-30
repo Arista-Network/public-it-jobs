@@ -1,5 +1,5 @@
 /* 공공·IT 채용 허브 — 최소 서비스워커 (네트워크 우선, 오프라인 시 마지막 사본) */
-const CACHE = 'jobhub-v8';
+const CACHE = 'jobhub-v9';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
