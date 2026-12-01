@@ -615,6 +615,30 @@ function qualTags(j){
 /* 공고 원문으로 바로 가는 보조 링크 — 알리오 공고는 상세로 들어가도 '공고문 PDF'와
    기관 공고 페이지를 카드에서 한 번에 열 수 있게 한다(2026-12-02 제보: 수자원공사). */
 function deepUrl(u){try{const x=new URL(u);const p=x.pathname.replace(/\/+$/,'');return (p.length>0&&p!=='/')||x.search.length>0;}catch(e){return false;}}
+/* 알리오 상세 링크 — PC는 recruitview.do?idx=… 그대로 두지만, 모바일에서는 알리오 자체 스크립트
+   (mobileCheck)가 idx를 버리고 모바일 메인(/mobile2021/home.do)으로 튕긴다(2026-12-02 제보).
+   모바일 기기에서는 같은 공고의 모바일 전용 상세(mobile2021/recruit/recruitView.do?idx=…)로 바꿔 연다. */
+const MOB_UA=/Android|iPhone|iPad|iPod|Mobile/i;
+function isMobileDevice(){
+  try{
+    const ua=navigator.userAgent||'';
+    if(MOB_UA.test(ua))return true;
+    /* iPadOS 13+는 데스크톱 UA(Macintosh)로 오므로 터치 지원으로 함께 판별한다. */
+    if(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)return true;
+  }catch(e){}
+  return false;
+}
+function openUrl(u){
+  if(!u||!isMobileDevice())return u;
+  try{
+    const x=new URL(u,location.href);
+    if(x.hostname==='job.alio.go.kr'&&/^\/recruitview\.do\/?$/.test(x.pathname)){
+      const idx=x.searchParams.get('idx');
+      if(idx)return 'https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx='+encodeURIComponent(idx);
+    }
+  }catch(e){}
+  return u;
+}
 function srcLinks(j){
   const out=[];
   const at=(j.attach||[])[0];
@@ -638,7 +662,7 @@ function rowHTML(j){
    +'<div class="body">'
    +'<div class="rl1"><span class="org">'+esc(j.org)+'</span>'+blindBadge(j)+ddBadge(j)
    +'<label class="star"><input type="checkbox" class="starck" data-id="'+j.id+'"'+(stars.has(j.id)?' checked':'')+'><span></span></label></div>'
-   +'<a class="ttl" href="'+esc(j.url)+'" target="_blank" rel="noopener">'+esc(j.title)+'</a>'
+   +'<a class="ttl" href="'+esc(openUrl(j.url))+'" target="_blank" rel="noopener">'+esc(j.title)+'</a>'
    +(meta.length?'<div class="rl2">'+esc(meta.join(' · '))+'</div>':'')
    +(tags?'<div class="rl3">'+tags+'</div>':'')
    +(roles?'<div class="roles">'+roles+'</div>':'')
