@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.aristanetwork.publicitjobs",
       "sha256_cert_fingerprints": [
-        "E6:4A:25:4E:6B:DB:3F:AE:7E:34:D1:52:32:A5:A7:4D:A5:F4:13:F7:F6:52:1F:6C:7A:53:1D:30:45:A0:44:21"
+        "E6:4A:25:4E:6B:DB:3F:AE:7E:34:D1:52:32:A5:A7:4D:A5:F4:13:F7:F6:52:1F:6C:7A:53:1D:30:45:A0:44:21",
+        "43:46:D0:CC:F0:0B:1D:4A:46:4F:7A:8E:46:6D:43:93:04:4A:21:69:98:22:88:95:1D:91:49:03:36:B6:7C:8C"
       ]
     }
   }
