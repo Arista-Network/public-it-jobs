@@ -1,5 +1,5 @@
 /* 공채집(GONGCHAEJIP) — 최소 서비스워커 (네트워크 우선, 오프라인 시 마지막 사본) */
-const CACHE = 'gongchaejip-v13';
+const CACHE = 'gongchaejip-v14';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
