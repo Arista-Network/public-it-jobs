@@ -1171,6 +1171,7 @@ function applyPreset(idx){
   syncControls();
   document.querySelectorAll('.grp').forEach(g=>{const k=g.dataset.g;if(state[k]&&state[k].size)g.classList.remove('closed');});
   render();
+  if(draft){draft=cloneState(state);renderSheet();collapseTree('#sheetBody');}
   expandTreeFor(state);
   if(isMobile())window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -1207,6 +1208,8 @@ function applyMy(idx){
   Object.assign(state,{q:S.q,sort:S.sort,langStatus:S.langStatus,certStatus:S.certStatus,dl:S.dl,
     payOnly:S.payOnly,ratingOnly:S.ratingOnly,pubOnly:S.pubOnly,starOnly:S.starOnly,hideClosed:S.hideClosed});
   syncControls(); render();
+  /* 시트를 열어 둔 채로 불러오면 시트의 임시 조건도 같이 맞춘다(적용하기가 되돌리지 않게). */
+  if(draft){draft=cloneState(state);renderSheet();collapseTree('#sheetBody');}
   expandTreeFor(state);
   if(isMobile())window.scrollTo({top:0,behavior:'smooth'});
 }
