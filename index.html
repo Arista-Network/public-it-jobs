@@ -221,19 +221,13 @@ body.intro-open{overflow:hidden}
 .fdrawer .chipk{background:#fff}
 .fdrawer .chipk .ck{padding-left:9px;font-size:11.6px}
 .fdrawer .chipk .ck span{max-width:128px}
-/* 2026-12-04(v19) '하위 선택' 표기 — 자기 자신은 선택되지 않았지만 아래 단계(세부 직무·기술)가
-   선택된 상위 칩. 점선 시안 테두리 + 옅은 배경 + 하위 개수 배지로 보여 준다.
-   (.fdrawer .chipk{background:#fff} 가 뒤에 있어 선택 색을 덮어쓰던 것도 함께 바로잡는다) */
+/* 2026-12-05(v21) 선택 표기 통일 — 점선·연한 배경(.part)·하위 개수 배지(.subn)를 모두 없앴다.
+   어느 단계든 선택된 칩(자기 자신이든, 하위만 골랐든)은 같은 진한 청록색(.on) 하나로 보여 준다.
+   '전체'인지 '일부'인지는 각 서랍 맨 앞의 `전체` 칩(.allc)이 켜져 있는지로 구분한다. */
 .fdrawer .chipk.on{background:var(--ice);border-color:var(--ice)}
-.fdrawer .chipk.part{background:#E8FBFF}
-.chipk.part{background:#ECFEFF;border:1px dashed #67C3D4}
-.chipk.part .ck{color:var(--ice-d);font-weight:800}
-.chipk.part .ck span::before{content:"✓ ";font-weight:900;color:var(--ice)}
-.chipk.part .ck em{color:#5AAEC0}
-.chipk.part .ftg{color:#7FCBDC}
-.chipk .subn,.mf .subn{font-style:normal;font-size:9.4px;font-weight:900;line-height:1;background:var(--ice);color:#fff;
-  border-radius:999px;min-width:15px;padding:2px 4px;text-align:center;letter-spacing:-.2px;flex:0 0 auto;font-variant-numeric:tabular-nums}
-.chipk.part .subn,.mf.part .subn{background:#fff;color:var(--ice-d);box-shadow:inset 0 0 0 1px #A5E3EE}
+.chipk.allc{padding:0;font:inherit;cursor:pointer}
+.chipk.allc .ck{padding:4px 10px}
+.chipk.allc .ck span{max-width:none}
 .ftech{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:7px 0 1px;padding:7px 8px 8px;
   background:#fff;border:1px solid #E3EDF3;border-radius:11px;animation:fdIn .16s ease both}
 .ftech[hidden]{display:none}
@@ -391,11 +385,10 @@ footer b{color:var(--sub)}
  .mf.on span::before{content:"✓ ";font-weight:900}
  .mf.on em{color:#CFFAFE}
  .mf.zero:not(.on){opacity:.45}
- /* 하위가 선택된 상위 칩(자기 자신은 미선택) — 점선 시안 */
- .mf.part{background:#ECFEFF;border:1px dashed #67C3D4;color:var(--ice-d);font-weight:800}
- .mf.part span::before{content:"✓ ";font-weight:900;color:var(--ice)}
- .mf.part em{color:#5AAEC0}
- .mf.part .cv{opacity:.85}
+ /* v21 — 선택된 칩은 단계와 상관없이 같은 진한 청록색(.on). 서랍 맨 앞 `전체` 칩(.allc)이
+    그 단계의 '전체 선택'을 나타낸다. */
+ .mf.allc{font-weight:800}
+ .tchip.allc{font-weight:800}
  .sh-sub{flex:0 0 100%;display:flex;align-items:baseline;gap:6px;margin:6px 0 1px;font-size:11.5px;font-weight:800;color:var(--ice-d)}
  .sh-sub span{font-weight:600;color:var(--mute);font-size:10.5px}
  /* 직무·기술 — 컴팩트 칩 + 아래 서랍형(모바일 크기) */
@@ -547,7 +540,7 @@ footer b{color:var(--sub)}
 </div>
 <footer>
 <b>공채집 (GONGCHAEJIP)</b> · 마감일은 각 플랫폼 공고 표기 기준이고, 전형 방식은 원문에 적힌 경우만 표시합니다. 지원 전 원문 공고에서 꼭 확인하세요. ★ 관심 표시와 ‘내 필터’는 이 브라우저에 저장됩니다.<br>
-데이터 기준일 2026-12-04 · 매일 자동 갱신 · 수집·판정 기준은 <a href="CRAWL_SPEC.md">CRAWL_SPEC.md</a>
+데이터 기준일 2026-12-05 · 매일 자동 갱신 · 수집·판정 기준은 <a href="CRAWL_SPEC.md">CRAWL_SPEC.md</a>
 </footer>
 <div class="scrim" id="scrim"></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="필터" aria-hidden="true">
@@ -927,29 +920,110 @@ function clearBranch(S,level,v){
   }
   return n;
 }
-/* 상위 칩에 .on(자신 선택) / .part(하위만 선택) / 하위 개수 배지를 인디다. */
+/* 상위 칩 표기 (2026-12-05 v21) — 자기 자신이 선택됐든, 하위(세부 직무·기술)만 골랐든
+   똑같이 진한 청록색(.on) 하나로 보여 준다. 점선(.part)·하위 개수 배지(.subn)는 쓰지 않는다.
+   '전체 / 일부' 구분은 그 서랍 맨 앞의 `전체` 칩(.allc)이 켜졌는지로 한다(syncAllChips). */
 function paintParentChip(el,sel,n){
-  const part=!sel&&n>0;
-  el.classList.toggle('on',sel);
-  el.classList.toggle('part',part);
-  let b=el.querySelector('.subn');
-  if(part){
-    if(!b){b=document.createElement('b');b.className='subn';b.setAttribute('aria-hidden','true');}
-    b.textContent=n;
-    const cv=el.querySelector('.cv');
-    if(cv)cv.before(b); else {const ck=el.querySelector('.ck');(ck||el).appendChild(b);}
-    el.setAttribute('title','하위 '+n+'개 선택됨');
+  el.classList.toggle('on',!!(sel||n>0));
+  el.classList.remove('part');
+  const b=el.querySelector('.subn'); if(b)b.remove();
+  el.removeAttribute('title');
+}
+/* ── `전체` 칩 (2026-12-05 v21) ─────────────────────────────────────────
+   세부 직무 서랍 맨 앞 = 그 대분류 전체, 기술 서랍 맨 앞 = 그 세부 직무 전체.
+   상태는 따로 저장하지 않고 지금 선택에서 계산한다:
+     · 대분류 `전체` = 대분류가 선택돼 있고 그 아래 중분류·기술 선택이 없다.
+     · 세부 직무 `전체` = 세부 직무가 선택돼 있고 그 기술 선택이 없다. */
+function famAllOn(S,fam){ return !!(S&&S.fams&&S.fams.has(fam)&&subUnder(S,'fams',fam)===0); }
+function midAllOn(S,mid){ return !!(S&&S.mids&&S.mids.has(mid)&&subUnder(S,'mids',mid)===0); }
+/* `전체`를 누르면 그 아래(중분류·기술)만 비우고 위 단계는 선택 상태로 둔다. */
+function clearUnder(S,level,key){
+  if(!S)return 0;
+  let n=0;
+  const dropTech=t=>{if(S.techs.has(t)){S.techs.delete(t);n++;}if(S.techVia)delete S.techVia[t];};
+  if(level==='mids'){
+    for(const m of [...S.mids])if(MIDFAM[m]===key){S.mids.delete(m);n++;}
+    for(const t of [...S.techs]){const m=techViaMid(S,t);if(m&&MIDFAM[m]===key)dropTech(t);}
+    S.fams.add(key);
   }else{
-    if(b)b.remove();
-    el.removeAttribute('title');
+    for(const t of [...S.techs])if(techViaMid(S,t)===key)dropTech(t);
+    S.mids.add(key);
+    const fm=MIDFAM[key]; if(fm)S.fams.add(fm);
+  }
+  return n;
+}
+function allChipHTML(level,key,kind,on,n){
+  const o=on?' on':'', cnt=(n||0);
+  if(kind==='pc'&&level==='mids')
+    return '<button type="button" class="chipk allc'+o+'" data-allc="mids" data-fam="'+key+'" aria-label="'+esc(FAMLABEL[key]||key)+' 전체"><span class="ck"><span>전체</span><em>'+cnt+'</em></span></button>';
+  if(level==='mids')
+    return '<button type="button" class="mf midc allc'+o+'" data-allc="mids" data-fam="'+key+'" aria-label="'+esc(FAMLABEL[key]||key)+' 전체"><span>전체</span><em>'+cnt+'</em></button>';
+  if(kind==='pc')
+    return '<button type="button" class="tchip allc'+o+'" data-allc="techs" data-mid="'+key+'"><span>전체</span><em>'+cnt+'</em></button>';
+  return '<button type="button" class="mf xs allc'+o+'" data-allc="techs" data-mid="'+key+'"><span>전체</span><em>'+cnt+'</em></button>';
+}
+/* 화면을 처음 그릴 때 각 세부 직무 서랍 맨 앞에 `전체` 칩을 넣는다(PC·모바일 공통). */
+function ensureAllChips(){
+  document.querySelectorAll('.ftree .fdrawer').forEach(d=>{
+    const grid=d.querySelector('.fgrid.mids'); if(!grid||grid.querySelector('[data-allc="mids"]'))return;
+    const fam=d.dataset.fd; if(!fam)return;
+    const kind=d.closest('.ftree').classList.contains('mob')?'sheet':'pc';
+    grid.insertAdjacentHTML('afterbegin',allChipHTML('mids',fam,kind));
+  });
+}
+/* `전체` 칩의 개수 — 그 아래 단계 선택을 빼고 셉니다(전체를 누를 때 보이는 건수).
+   예: 세부 직무 `전체` = 기술 선택과 상관없이 그 대분류에 드는 공고 수. */
+function wholeCounts(S){
+  const fams={},mids={};
+  if(!S)return {fams,mids};
+  const F=Object.assign({},S,{mids:new Set(),techs:new Set()});
+  const M=Object.assign({},S,{techs:new Set()});
+  for(const j of JOBS){
+    if(pass(j,'mids',F))for(const v of (j.fams||[]))fams[v]=(fams[v]||0)+1;
+    if(pass(j,'techs',M))for(const v of (j.mids||[]))mids[v]=(mids[v]||0)+1;
+  }
+  return {fams,mids};
+}
+/* `전체` 칩의 켜짐/꺼짐과 개수를 지금 선택에 맞춘다. */
+function syncAllChips(S){
+  if(!S)return;
+  const nodes=document.querySelectorAll('.allc');
+  if(!nodes.length)return;
+  const w=wholeCounts(S);
+  document.querySelectorAll('.allc[data-allc="mids"]').forEach(el=>{
+    const fam=el.dataset.fam, on=famAllOn(S,fam);
+    el.classList.toggle('on',on);
+    const em=el.querySelector('em'); if(em)em.textContent=(w.fams[fam]||0);
+  });
+  document.querySelectorAll('.allc[data-allc="techs"]').forEach(el=>{
+    const mid=el.dataset.mid, on=midAllOn(S,mid);
+    el.classList.toggle('on',on);
+    const em=el.querySelector('em'); if(em)em.textContent=(w.mids[mid]||0);
+  });
+}
+/* `전체` 클릭 — 그 아래 선택을 비우고 위 단계를 선택 상태로 만든다. */
+function clickAll(el,S){
+  if(!S)return;
+  const lvl=el.dataset.allc;
+  const key=lvl==='mids'?el.dataset.fam:el.dataset.mid;
+  if(!key)return;
+  if(lvl==='mids'){
+    /* 이미 그 대분류 전체 상태면 한 번 더 눌렀을 때 그대로 둔다(선택 자체는 유지). */
+    if(famAllOn(S,key))return;
+    clearUnder(S,'mids',key);
+  }else{
+    if(midAllOn(S,key))return;
+    clearUnder(S,'techs',key);
   }
 }
 function syncParentMarks(S){
   if(!S)return;
   document.querySelectorAll('.ftree .famc[data-fam], .ftree .chipk[data-fam]').forEach(el=>{
+    if(el.classList.contains('allc'))return;   /* `전체` 칩은 syncAllChips 가 따로 칠한다 */
     const v=el.dataset.fam; paintParentChip(el,S.fams.has(v),subUnder(S,'fams',v));
   });
   document.querySelectorAll('.ftree .midc[data-mid], .ftree .chipk[data-mid]').forEach(el=>{
+    if(el.classList.contains('allc'))return;
     const v=el.dataset.mid; paintParentChip(el,S.mids.has(v),subUnder(S,'mids',v));
   });
 }
@@ -964,7 +1038,9 @@ function techChipHTML(t,kind,counts){
 function techBoxHTML(mid,kind,counts,all){
   const ts=MIDTECH[mid]||[];
   const show=all?ts:ts.slice(0,TECHCAP);
+  const S=(kind==='sheet'&&draft)?draft:state;
   let h='<div class="ft-name">'+esc(MIDLABEL[mid]||mid)+' 기술</div>';
+  h+=allChipHTML('techs',mid,kind==='pc'?'pc':'sheet',midAllOn(S,mid),((counts&&counts.mids)||{})[mid]||0);
   h+=show.map(t=>techChipHTML(t,kind,counts)).join('');
   if(ts.length>TECHCAP)
     h+=all?('<button class="tmore" type="button" data-more="'+mid+'" data-kind="'+kind+'" data-collapse="1">− 접기</button>')
@@ -977,8 +1053,10 @@ function fillTechBox(box,mid,kind,all){
   box.dataset.built='1';
   box.dataset.all=all?'1':'';
   const sel=(kind==='sheet'&&draft?draft:state).techs;
-  if(kind==='pc')box.querySelectorAll('.f-techs').forEach(cb=>{cb.checked=sel.has(cb.value);});
+  if(kind==='pc')box.querySelectorAll('.f-techs').forEach(cb=>{cb.checked=sel.has(cb.value);
+    const lab=cb.closest('.tchip'); if(lab)lab.classList.toggle('on',cb.checked);});
   else box.querySelectorAll('[data-g="techs"]').forEach(b=>b.classList.toggle('on',sel.has(b.dataset.v)));
+  syncAllChips(kind==='sheet'&&draft?draft:state);   /* 기술 서랍 맨 앞 `전체` 칩(v21) */
 }
 /* ── 컴팩트 칩 + 아래 서랍형 트리 (2026-12-03 3차) ──
    서랍(.fdrawer)은 대분류 칩 묶음 바로 아래에서 열리고, 그 안에 중분류 칩이 흐른다.
@@ -1157,6 +1235,7 @@ function render(){
   const counts=facetCounts();
   LASTCOUNTS=counts;
   updateOptions(counts);
+  syncAllChips(state);   /* 서랍 맨 앞 `전체` 칩(v21) */
   document.querySelectorAll('.grp').forEach(g=>{
     const key=g.dataset.g; let n=(state[key]&&state[key].size)||0;
     if(key==='famtree')n=state.fams.size+state.mids.size+state.techs.size;
@@ -1211,6 +1290,9 @@ document.addEventListener('click',e=>{
   if(ftg){toggleNode(ftg);return;}
   const tmore=e.target.closest('.tmore');
   if(tmore){const box=tmore.closest('.ftech');if(box)fillTechBox(box,tmore.dataset.more,tmore.dataset.kind,!tmore.dataset.collapse);return;}
+  /* 서랍 맨 앞 `전체` 칩(PC 사이드바) — 하위 선택만 비우고 위 단계는 선택으로 둔다(v21). */
+  const allb=e.target.closest('.allc');
+  if(allb&&allb.closest('aside')){clickAll(allb,state);syncControls();render();return;}
   const gh=e.target.closest('.gh');
   if(gh){gh.closest('.grp').classList.toggle('closed');return;}
   const sg=e.target.closest('.sg');
@@ -1434,7 +1516,15 @@ function afterRender(){
   document.querySelectorAll('aside .ck').forEach(l=>{
     const cb=l.querySelector('input[type=checkbox]'); if(!cb||cb.id==='hideClosed')return;
     l.classList.toggle('on',cb.checked);
-    const chip=l.closest('.chipk'); if(chip)chip.classList.toggle('on',cb.checked);
+    const chip=l.closest('.chipk'); if(!chip)return;
+    /* 대분류·중분류 칩은 syncParentMarks 가 하위 선택까지 보고 칠한다(v21 .on 단일 표기) */
+    const cls=[...cb.classList].find(c=>c.startsWith('f-'))||'';
+    if(cls==='f-fams'||cls==='f-mids')return;
+    chip.classList.toggle('on',cb.checked);
+  });
+  /* PC 기술 칩도 선택되면 .on(진한 청록색) — 체크박스만 바뀌고 칩 색이 그대로던 것을 맞춘다(v21) */
+  document.querySelectorAll('aside .tchip .f-techs').forEach(cb=>{
+    const t=cb.closest('.tchip'); if(t)t.classList.toggle('on',cb.checked);
   });
   // 요약 스트립·헤더 통계는 오늘 날짜 기준으로 매번 다시 센다(빌드값 고정 금지)
   let nOpen=0, nSoon=0, nAlways=0, nToday=0;
@@ -1505,7 +1595,8 @@ function renderSheet(){
   const ap=$id('sheetApply'); if(ap)ap.textContent='적용하기 ('+n.toLocaleString()+'건 보기)';
   const mf=$id('mFilterN'); if(mf)mf.textContent=activeCount(draft);
   const fbtn=$id('mFilterBtn'); if(fbtn)fbtn.classList.toggle('has',activeCount(draft)>0);
-  syncParentMarks(draft);   /* 상위 칩에 '하위 n개 선택' 표시 */
+  syncParentMarks(draft);   /* 선택된 상위 칩은 진한 청록색(.on)으로 */
+  syncAllChips(draft);      /* 서랍 맨 앞 `전체` 칩(v21) */
 }
 function applyDraft(){
   if(!draft)return;
@@ -1549,6 +1640,9 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-clear]')){clearFilters();syncControls();render();return;}
   if(e.target.closest('#more')){listLimit+=mobileBatch();render();return;}
   if(!draft)return;
+  /* 서랍 맨 앞 `전체` 칩(모바일 시트) — 하위 선택만 비우고 위 단계는 선택으로 둔다(v21). */
+  const allb=e.target.closest('#sheetBody [data-allc]');
+  if(allb){clickAll(allb,draft);renderSheet();return;}
   const gc=e.target.closest('#sheetBody [data-g]');
   if(gc){const g=gc.dataset.g,v=gc.dataset.v;
     /* ∨(화살표)는 서랍만 여닫는다 — 서랍을 닫으면서 상위 선택까지 풀리던 문제(제보) 수정 */
@@ -1591,7 +1685,7 @@ if(myIn)myIn.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault
 /* ── 공고 데이터 로드 → 렌더 ─────────────────────────────────────────
    데이터 파일(data/jobs_N.json)을 병렬로 받아 이어 붙인 뒤 화면을 그린다.
    한 파일이라도 실패하면 목록 대신 안내 문구를 띄운다(빈 화면 방지). */
-function bootRender(){renderMyFilters();render();}
+function bootRender(){ensureAllChips();renderMyFilters();render();}
 function loadJobs(){
   return fetch('data/parts.json',{cache:'no-cache'}).then(function(r){
     if(!r.ok)throw new Error('parts.json HTTP '+r.status);
