@@ -1150,11 +1150,11 @@
 "백엔드"
 ],
 "employment_type": "정규직",
-"career": "경력",
+"career": "무관",
 "regions": [
 "경기"
 ],
-"edu": "학력무관",
+"edu": "석사·박사 필수",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -1167,27 +1167,36 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
-"has_pay": false,
-"pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
+"benefits": [
+"식사·식대",
+"기숙사·주거지원"
+],
+"has_pay": true,
+"pay_text": "연봉 5,000만원의",
+"stage": "필기·인적성(기타)",
+"stage_ev": "수시로 검토되며, 합격자에 한하여 2주 내로 개별 연락 드려요. STEP 2. 인적성 약 1시간 정도 소요되는 지원 직무에 맞",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "무 시간 : 주 40시간 (08시 ~ 12시 자율 출퇴근제 시행) 허위 사실 발견 시, 채용 이후에도 채용이",
 "dl_type": "마감일",
 "deadline": "2026-12-12",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://vimosoft.ninehire.site/job_posting/WOipjJkA",
+"url": "https://vimosoft.ninehire.site/job_posting/vOzMYryg",
 "evidence": "직무명 일치",
 "memo": "개발팀 개발",
 "official": true,
 "company_url": "https://vimosoft.ninehire.site/",
-"stages": [],
-"tech": [],
+"stages": [
+"인적성·필기"
+],
+"tech": [
+"android",
+"ios",
+"git"
+],
 "intern": "",
 "mids": [
 "be"
@@ -1215,10 +1224,12 @@
 "IT기업"
 ],
 "roles": [
-"백엔드"
+"DevOps",
+"백엔드",
+"프론트엔드"
 ],
 "employment_type": "정규직",
-"career": "경력",
+"career": "무관",
 "regions": [
 "경기"
 ],
@@ -1235,33 +1246,46 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
-"has_pay": false,
-"pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
+"benefits": [
+"식사·식대",
+"기숙사·주거지원"
+],
+"has_pay": true,
+"pay_text": "연봉 5,000만원의",
+"stage": "필기·인적성(기타)",
+"stage_ev": "수시로 검토되며, 합격자에 한하여 2주 내로 개별 연락 드려요. STEP 2. 인적성 약 1시간 정도 소요되는 지원 직무에 맞",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "무 시간 : 주 40시간 (08시 ~ 12시 자율 출퇴근제 시행) 허위 사실 발견 시, 채용 이후에도 채용이",
 "dl_type": "마감일",
 "deadline": "2026-12-12",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://vimosoft.ninehire.site/job_posting/WOipjJkA",
+"url": "https://vimosoft.ninehire.site/job_posting/J8kyT0lj",
 "evidence": "직무명 일치",
 "memo": "개발팀 개발",
 "official": true,
 "company_url": "https://vimosoft.ninehire.site/",
-"stages": [],
-"tech": [],
+"stages": [
+"인적성·필기"
+],
+"tech": [
+"cpp",
+"csharp",
+"jenkins",
+"git"
+],
 "intern": "",
 "mids": [
-"be"
+"be",
+"fe",
+"devops"
 ],
 "fams": [
-"dev"
+"dev",
+"devops"
 ],
 "logo": "logos/org-b02208dafc.png",
 "interview": false,
@@ -1283,14 +1307,16 @@
 "IT기업"
 ],
 "roles": [
-"백엔드"
+"클라우드",
+"백엔드",
+"프론트엔드"
 ],
 "employment_type": "인턴",
 "career": "무관",
 "regions": [
 "경기"
 ],
-"edu": "학력무관",
+"edu": "석사·박사 필수",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -1303,27 +1329,50 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
-"has_pay": false,
-"pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
+"benefits": [
+"식사·식대",
+"기숙사·주거지원"
+],
+"has_pay": true,
+"pay_text": "연봉 4,800만원",
+"stage": "필기·인적성(기타)",
+"stage_ev": "수시로 검토되며, 합격자에 한하여 2주 내로 개별 연락 드려요. STEP 2. 인적성 약 1시간 정도 소요되는 지원 직무에 맞",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "무 시간 : 주 40시간 (08시 ~ 12시 자율 출퇴근제 시행) 허위 사실 발견 시, 채용 이후에도 채용이",
 "dl_type": "마감일",
 "deadline": "2026-12-12",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://vimosoft.ninehire.site/job_posting/WOipjJkA",
+"url": "https://vimosoft.ninehire.site/job_posting/R0j8bIeV",
 "evidence": "직무명 일치",
 "memo": "개발팀 개발",
 "official": true,
 "company_url": "https://vimosoft.ninehire.site/",
-"stages": [],
-"tech": [],
+"stages": [
+"인적성·필기",
+"과제전형",
+"포트폴리오"
+],
+"tech": [
+"java",
+"python",
+"js",
+"ts",
+"kotlin",
+"spring",
+"node",
+"django",
+"aws",
+"azure",
+"docker",
+"k8s",
+"hadoop",
+"spark",
+"git"
+],
 "intern": "채용연계형",
 "mids": [
 "be"
@@ -4713,7 +4762,7 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://fptcareer.ninehire.site/job_posting/iepEsFG4",
+"url": "https://fptcareer.ninehire.site/job_posting/WL6awOqG",
 "evidence": "직무명 일치",
 "memo": "KS Developer",
 "official": true,
@@ -5501,6 +5550,7 @@
 "중견·중소기업"
 ],
 "roles": [
+"백엔드",
 "데이터·AI"
 ],
 "employment_type": "정규직",
@@ -5521,32 +5571,44 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"복지포인트",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
-"stage_ev": "",
+"stage_ev": "채용 절차 서류전형 &rarr; 1차면접 &rarr; 조직적합도 검사 &rarr; 2차면접 &rarr; 처우협의 &rarr; ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "수 있는 환경을 지원합니다 💪 격주 금요일 유연근무제 운영 조식 및 간식 제공 사내 카페테리아 운영",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://goodaiglobal.ninehire.site/job_posting/lOWUshHR",
+"url": "https://goodaiglobal.ninehire.site/job_posting/7DWwZFma",
 "evidence": "직무명 일치",
 "memo": "구다이글로벌 IT",
 "official": true,
 "company_url": "https://goodaiglobal.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"과제전형"
+],
+"tech": [
+"python",
+"llm",
+"git",
+"erp"
+],
 "intern": "",
 "mids": [
+"be",
 "ml"
 ],
 "fams": [
+"dev",
 "data"
 ],
 "logo": "logos/org-a293f951c9.png",
@@ -5589,27 +5651,35 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"복지포인트",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
-"stage_ev": "",
+"stage_ev": "채용 절차 서류전형 &rarr; 1차면접 &rarr; 조직적합도 검사 &rarr; 2차면접 &rarr; 처우협의 &rarr; ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "수 있는 환경을 지원합니다 💪 격주 금요일 유연근무제 운영 조식 및 간식 제공 사내 카페테리아 운영",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://goodaiglobal.ninehire.site/job_posting/lOWUshHR",
+"url": "https://goodaiglobal.ninehire.site/job_posting/tNaVHytW",
 "evidence": "직무명 일치",
 "memo": "구다이글로벌 IT",
 "official": true,
 "company_url": "https://goodaiglobal.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"과제전형",
+"포트폴리오"
+],
+"tech": [
+"llm"
+],
 "intern": "",
 "mids": [
 "ml"
@@ -5637,7 +5707,12 @@
 "중견·중소기업"
 ],
 "roles": [
-"백엔드"
+"인프라",
+"클라우드",
+"DevOps",
+"백엔드",
+"데이터·AI",
+"DB·DBA"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -5657,27 +5732,37 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"복지포인트",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
-"stage_ev": "",
+"stage_ev": "채용 절차 서류전형 &rarr; 1차면접 &rarr; 조직적합도 검사 &rarr; 2차면접 &rarr; 처우협의 &rarr; ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "수 있는 환경을 지원합니다 💪 격주 금요일 유연근무제 운영 조식 및 간식 제공 사내 카페테리아 운영",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://goodaiglobal.ninehire.site/job_posting/lOWUshHR",
+"url": "https://goodaiglobal.ninehire.site/job_posting/LeA4blvF",
 "evidence": "직무명 일치",
 "memo": "구다이글로벌 IT",
 "official": true,
 "company_url": "https://goodaiglobal.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"과제전형"
+],
+"tech": [
+"docker",
+"llm",
+"git",
+"erp"
+],
 "intern": "",
 "mids": [
 "be"
@@ -5705,6 +5790,8 @@
 "중견·중소기업"
 ],
 "roles": [
+"클라우드",
+"백엔드",
 "데이터·AI"
 ],
 "employment_type": "정규직",
@@ -5725,27 +5812,37 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"복지포인트",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
-"stage_ev": "",
+"stage_ev": "채용 절차 서류전형 &rarr; 1차면접 &rarr; 조직적합도 검사 &rarr; 2차면접 &rarr; 처우협의 &rarr; ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "수 있는 환경을 지원합니다 💪 격주 금요일 유연근무제 운영 조식 및 간식 제공 사내 카페테리아 운영",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://goodaiglobal.ninehire.site/job_posting/lOWUshHR",
+"url": "https://goodaiglobal.ninehire.site/job_posting/vr5ZJ3zJ",
 "evidence": "직무명 일치",
 "memo": "구다이글로벌 IT",
 "official": true,
 "company_url": "https://goodaiglobal.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"과제전형"
+],
+"tech": [
+"python",
+"llm",
+"git",
+"erp"
+],
 "intern": "",
 "mids": [
 "de"
@@ -5773,7 +5870,9 @@
 "중견·중소기업"
 ],
 "roles": [
-"정보보안"
+"네트워크",
+"정보보안",
+"클라우드"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -5788,32 +5887,54 @@
 "lang_ev": "",
 "lang_cuts": [],
 "lang_cut_ev": "",
-"certs": [],
+"certs": [
+"정보보안기사"
+],
 "cert_req": [],
-"cert_pref": [],
-"cert_ev": "",
-"qual_notes": [],
-"benefits": [],
+"cert_pref": [
+"정보보안기사"
+],
+"cert_ev": "ISMS-P·ISO 27001 등 정보보호 인증 대응 경험 또는 정보보안기사·CISSP 등 관련 자격을 보유하신 분",
+"qual_notes": [
+"CISSP 자격"
+],
+"benefits": [
+"복지포인트",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
-"stage_ev": "",
+"stage_ev": "채용 절차 서류전형 &rarr; 1차면접 &rarr; 조직적합도 검사 &rarr; 2차면접 &rarr; 처우협의 &rarr; ",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "수 있는 환경을 지원합니다 💪 격주 금요일 유연근무제 운영 조식 및 간식 제공 사내 카페테리아 운영",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://goodaiglobal.ninehire.site/job_posting/lOWUshHR",
+"url": "https://goodaiglobal.ninehire.site/job_posting/ZCr4LEhj",
 "evidence": "직무명 일치",
 "memo": "구다이글로벌 정보보호",
 "official": true,
 "company_url": "https://goodaiglobal.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"과제전형"
+],
+"tech": [
+"linux",
+"aws",
+"azure",
+"gcp",
+"monitor",
+"firewall",
+"siem",
+"edr",
+"waf",
+"isms"
+],
 "intern": "",
 "mids": [
 "seceng"
@@ -11712,7 +11833,11 @@
 "중견·중소기업"
 ],
 "roles": [
-"백엔드"
+"클라우드",
+"DevOps",
+"백엔드",
+"프론트엔드",
+"DB·DBA"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -11732,7 +11857,11 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"식사·식대",
+"건강검진·의료비",
+"통근버스·교통비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
@@ -11746,19 +11875,41 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://merakiplace.ninehire.site/job_posting/DJ7qR8fs",
+"url": "https://merakiplace.ninehire.site/job_posting/K37T4PUw",
 "evidence": "직무명 일치",
 "memo": "Engineering Engineer",
 "official": true,
 "company_url": "https://merakiplace.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"python",
+"ts",
+"go",
+"kotlin",
+"rust",
+"spring",
+"node",
+"aws",
+"azure",
+"gcp",
+"docker",
+"k8s",
+"gitlabci",
+"monitor",
+"postgres",
+"llm",
+"junit",
+"git"
+],
 "intern": "",
 "mids": [
-"be"
+"be",
+"fe",
+"cloud"
 ],
 "fams": [
-"dev"
+"dev",
+"infra"
 ],
 "logo": "logos/org-e50a1621a6.png",
 "interview": false,
@@ -11780,7 +11931,11 @@
 "중견·중소기업"
 ],
 "roles": [
-"백엔드"
+"시스템·서버",
+"클라우드",
+"DevOps",
+"백엔드",
+"프론트엔드"
 ],
 "employment_type": "정규직",
 "career": "경력",
@@ -11800,7 +11955,11 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"식사·식대",
+"건강검진·의료비",
+"통근버스·교통비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
@@ -11814,19 +11973,42 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://merakiplace.ninehire.site/job_posting/DJ7qR8fs",
+"url": "https://merakiplace.ninehire.site/job_posting/eOCuNKlp",
 "evidence": "직무명 일치",
 "memo": "Engineering Engineer",
 "official": true,
 "company_url": "https://merakiplace.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"java",
+"python",
+"js",
+"ts",
+"go",
+"kotlin",
+"swift",
+"django",
+"react",
+"nextjs",
+"android",
+"ios",
+"rn",
+"aws",
+"gcp",
+"gitlabci",
+"llm",
+"junit",
+"git"
+],
 "intern": "",
 "mids": [
-"be"
+"be",
+"fe",
+"sys"
 ],
 "fams": [
-"dev"
+"dev",
+"infra"
 ],
 "logo": "logos/org-e50a1621a6.png",
 "interview": false,
@@ -12419,7 +12601,7 @@
 "regions": [
 "경기"
 ],
-"edu": "학력무관",
+"edu": "석사·박사 필수",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -12435,8 +12617,8 @@
 "benefits": [],
 "has_pay": false,
 "pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
+"stage": "필기·인적성(기타)",
+"stage_ev": "직전 연봉 기재 [채용 절차] 서류 접수 &rarr; 1차 면접 &rarr; 인성 검사/면접 &rarr; 2차 면접 &rarr",
 "remote": false,
 "flex": false,
 "remote_ev": "",
@@ -12446,13 +12628,18 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://mobyus.ninehire.site/job_posting/enOUPgHG",
+"url": "https://mobyus.ninehire.site/job_posting/6qgGEhCL",
 "evidence": "직무명 일치",
 "memo": "모비어스 주식회사 Robotics",
 "official": true,
 "company_url": "https://mobyus.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"인적성·필기",
+"포트폴리오"
+],
+"tech": [
+"cpp"
+],
 "intern": "",
 "mids": [
 "be",
@@ -12477,75 +12664,6 @@
 },
 {
 "org": "모빌테크",
-"title": "[모빌테크] 2D,3D Data 라벨러 (프리랜서 - 재택근무)",
-"category": "IT기업",
-"cats": [
-"IT기업"
-],
-"roles": [
-"데이터·AI"
-],
-"employment_type": "무관",
-"career": "무관",
-"regions": [
-"서울"
-],
-"edu": "학력무관",
-"lang": "무관",
-"lang_tests": [],
-"lang_req": [],
-"lang_pref": [],
-"lang_ev": "",
-"lang_cuts": [],
-"lang_cut_ev": "",
-"certs": [],
-"cert_req": [],
-"cert_pref": [],
-"cert_ev": "",
-"qual_notes": [],
-"benefits": [],
-"has_pay": false,
-"pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
-"remote": false,
-"flex": false,
-"remote_ev": "",
-"flex_ev": "",
-"dl_type": "상시",
-"deadline": "",
-"sources": [
-"공식 채용관"
-],
-"url": "https://05as9ssr.ninehire.site/job_posting/36xnBYl2",
-"evidence": "직무명 일치",
-"memo": "빅데이터팀 데이터 관리",
-"official": true,
-"company_url": "https://05as9ssr.ninehire.site/recruit",
-"stages": [],
-"tech": [],
-"intern": "",
-"mids": [
-"de",
-"ml"
-],
-"fams": [
-"data"
-],
-"logo": "logos/org-26900970f3.png",
-"interview": false,
-"blind_rating": null,
-"blind_url": "",
-"blind_reviews": null,
-"post_url": "",
-"attach": [],
-"lang_cut_b": [],
-"lang_cut_text": "",
-"dday": null,
-"id": 162
-},
-{
-"org": "모빌테크",
 "title": "[모빌테크] 자율주행 차량 시험 · 개조 엔지니어 (신입,경력)",
 "category": "IT기업",
 "cats": [
@@ -12560,7 +12678,7 @@
 "서울",
 "경기"
 ],
-"edu": "학력무관",
+"edu": "전문학사 이상",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -12572,22 +12690,28 @@
 "cert_req": [],
 "cert_pref": [],
 "cert_ev": "",
-"qual_notes": [],
-"benefits": [],
+"qual_notes": [
+"관련 자격증"
+],
+"benefits": [
+"복지포인트",
+"자기계발·교육비",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
 "stage_ev": "",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "최고 성능 컴퓨터 &bull; 출퇴근 : 자율 근무제 🛎️ 유의사항 &bull; 입사지원 서류에 허위사",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://05as9ssr.ninehire.site/job_posting/36xnBYl2",
+"url": "https://05as9ssr.ninehire.site/job_posting/6Sx46Fwl",
 "evidence": "직무명 일치",
 "memo": "센서데이터팀 하드웨어",
 "official": true,
@@ -12611,7 +12735,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 163
+"id": 162
 },
 {
 "org": "모빌테크",
@@ -12621,78 +12745,10 @@
 "IT기업"
 ],
 "roles": [
+"백엔드",
 "데이터·AI"
 ],
-"employment_type": "무관",
-"career": "무관",
-"regions": [
-"서울"
-],
-"edu": "학력무관",
-"lang": "무관",
-"lang_tests": [],
-"lang_req": [],
-"lang_pref": [],
-"lang_ev": "",
-"lang_cuts": [],
-"lang_cut_ev": "",
-"certs": [],
-"cert_req": [],
-"cert_pref": [],
-"cert_ev": "",
-"qual_notes": [],
-"benefits": [],
-"has_pay": false,
-"pay_text": "",
-"stage": "미확인",
-"stage_ev": "",
-"remote": false,
-"flex": false,
-"remote_ev": "",
-"flex_ev": "",
-"dl_type": "상시",
-"deadline": "",
-"sources": [
-"공식 채용관"
-],
-"url": "https://05as9ssr.ninehire.site/job_posting/36xnBYl2",
-"evidence": "직무명 일치",
-"memo": "빅데이터팀 데이터 관리",
-"official": true,
-"company_url": "https://05as9ssr.ninehire.site/recruit",
-"stages": [],
-"tech": [],
-"intern": "",
-"mids": [
-"de",
-"ml"
-],
-"fams": [
-"data"
-],
-"logo": "logos/org-26900970f3.png",
-"interview": false,
-"blind_rating": null,
-"blind_url": "",
-"blind_reviews": null,
-"post_url": "",
-"attach": [],
-"lang_cut_b": [],
-"lang_cut_text": "",
-"dday": null,
-"id": 164
-},
-{
-"org": "모빌테크",
-"title": "[모빌테크] 자율주행 Sensor System Engineer   [Camera / LiDAR]",
-"category": "IT기업",
-"cats": [
-"IT기업"
-],
-"roles": [
-"시스템·서버"
-],
-"employment_type": "정규직",
+"employment_type": "계약직",
 "career": "경력",
 "regions": [
 "서울"
@@ -12710,27 +12766,114 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"복지포인트",
+"자기계발·교육비",
+"건강검진·의료비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
 "stage_ev": "",
 "remote": false,
-"flex": false,
+"flex": true,
 "remote_ev": "",
-"flex_ev": "",
+"flex_ev": "최고 성능 컴퓨터 &bull; 출퇴근 : 자율 근무제 🛎️ 유의사항 &bull; 입사지원 서류에 허위사",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://05as9ssr.ninehire.site/job_posting/36xnBYl2",
+"url": "https://05as9ssr.ninehire.site/job_posting/zDXRnCOF",
+"evidence": "직무명 일치",
+"memo": "빅데이터팀 데이터 관리",
+"official": true,
+"company_url": "https://05as9ssr.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"python"
+],
+"intern": "",
+"mids": [
+"be",
+"de",
+"ml"
+],
+"fams": [
+"dev",
+"data"
+],
+"logo": "logos/org-26900970f3.png",
+"interview": false,
+"blind_rating": null,
+"blind_url": "",
+"blind_reviews": null,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 163
+},
+{
+"org": "모빌테크",
+"title": "[모빌테크] 자율주행 Sensor System Engineer   [Camera / LiDAR]",
+"category": "IT기업",
+"cats": [
+"IT기업"
+],
+"roles": [
+"시스템·서버",
+"백엔드"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학사 이상",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"복지포인트",
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": true,
+"remote_ev": "",
+"flex_ev": "l; 근무요일/시간 : 주 5일(월~금) / 자율출퇴근제(코어타임 11시 ~ 15시) 🎁 복지 및 혜택",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://05as9ssr.ninehire.site/job_posting/KS0AG0qc",
 "evidence": "직무명 일치",
 "memo": "연구개발팀 연구직",
 "official": true,
 "company_url": "https://05as9ssr.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"python",
+"cpp",
+"linux",
+"git"
+],
 "intern": "",
 "mids": [
 "sys"
@@ -12748,7 +12891,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 165
+"id": 164
 },
 {
 "org": "무신사",
@@ -12838,7 +12981,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 166
+"id": 165
 },
 {
 "org": "무신사",
@@ -12905,7 +13048,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 167
+"id": 166
 },
 {
 "org": "무신사",
@@ -12982,7 +13125,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 168
+"id": 167
 },
 {
 "org": "무신사",
@@ -13066,7 +13209,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 169
+"id": 168
 },
 {
 "org": "무신사",
@@ -13137,7 +13280,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 170
+"id": 169
 },
 {
 "org": "무신사",
@@ -13206,7 +13349,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 171
+"id": 170
 },
 {
 "org": "무신사",
@@ -13290,7 +13433,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 172
+"id": 171
 },
 {
 "org": "무신사",
@@ -13371,7 +13514,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 173
+"id": 172
 },
 {
 "org": "무신사",
@@ -13442,7 +13585,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 174
+"id": 173
 },
 {
 "org": "무신사",
@@ -13521,7 +13664,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 175
+"id": 174
 },
 {
 "org": "무신사",
@@ -13600,7 +13743,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 176
+"id": 175
 },
 {
 "org": "무신사",
@@ -13674,7 +13817,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 177
+"id": 176
 },
 {
 "org": "무신사",
@@ -13746,7 +13889,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 178
+"id": 177
 },
 {
 "org": "무신사",
@@ -13818,7 +13961,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 179
+"id": 178
 },
 {
 "org": "무신사",
@@ -13902,7 +14045,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 180
+"id": 179
 },
 {
 "org": "무신사",
@@ -13985,7 +14128,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 181
+"id": 180
 },
 {
 "org": "무신사",
@@ -14064,7 +14207,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 182
+"id": 181
 },
 {
 "org": "무신사",
@@ -14131,7 +14274,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 183
+"id": 182
 },
 {
 "org": "버즈빌",
@@ -14213,7 +14356,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 184
+"id": 183
 },
 {
 "org": "버즈빌",
@@ -14291,7 +14434,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 185
+"id": 184
 },
 {
 "org": "버즈빌",
@@ -14384,7 +14527,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 186
+"id": 185
 },
 {
 "org": "버즈빌",
@@ -14482,7 +14625,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 187
+"id": 186
 },
 {
 "org": "서북",
@@ -14553,7 +14696,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 188
+"id": 187
 },
 {
 "org": "숨고",
@@ -14635,7 +14778,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 189
+"id": 188
 },
 {
 "org": "숨고",
@@ -14731,7 +14874,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 190
+"id": 189
 },
 {
 "org": "숨고",
@@ -14804,7 +14947,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 191
+"id": 190
 },
 {
 "org": "알스퀘어",
@@ -14880,7 +15023,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 192
+"id": 191
 },
 {
 "org": "알스퀘어",
@@ -14950,7 +15093,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 193
+"id": 192
 },
 {
 "org": "업스테이지",
@@ -15021,7 +15164,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 194
+"id": 193
 },
 {
 "org": "업스테이지",
@@ -15091,7 +15234,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 195
+"id": 194
 },
 {
 "org": "업스테이지",
@@ -15161,7 +15304,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 196
+"id": 195
 },
 {
 "org": "업스테이지",
@@ -15235,7 +15378,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 197
+"id": 196
 },
 {
 "org": "업스테이지",
@@ -15312,7 +15455,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 198
+"id": 197
 },
 {
 "org": "업스테이지",
@@ -15397,7 +15540,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 199
+"id": 198
 },
 {
 "org": "업스테이지",
@@ -15483,7 +15626,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 200
+"id": 199
 },
 {
 "org": "업스테이지",
@@ -15551,7 +15694,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 201
+"id": 200
 },
 {
 "org": "업스테이지",
@@ -15628,7 +15771,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 202
+"id": 201
 },
 {
 "org": "업스테이지",
@@ -15698,7 +15841,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 203
+"id": 202
 },
 {
 "org": "업스테이지",
@@ -15778,7 +15921,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 204
+"id": 203
 },
 {
 "org": "업스테이지",
@@ -15855,7 +15998,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 205
+"id": 204
 },
 {
 "org": "업스테이지",
@@ -15927,7 +16070,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 206
+"id": 205
 },
 {
 "org": "업스테이지",
@@ -15998,7 +16141,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 207
+"id": 206
 },
 {
 "org": "업스테이지",
@@ -16076,7 +16219,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 208
+"id": 207
 },
 {
 "org": "업스테이지",
@@ -16171,7 +16314,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 209
+"id": 208
 },
 {
 "org": "업스테이지",
@@ -16260,7 +16403,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 210
+"id": 209
 },
 {
 "org": "업스테이지",
@@ -16355,7 +16498,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 211
+"id": 210
 },
 {
 "org": "업스테이지",
@@ -16447,7 +16590,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 212
+"id": 211
 },
 {
 "org": "업스테이지",
@@ -16529,7 +16672,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 213
+"id": 212
 },
 {
 "org": "업스테이지",
@@ -16601,7 +16744,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 214
+"id": 213
 },
 {
 "org": "업스테이지",
@@ -16677,7 +16820,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 215
+"id": 214
 },
 {
 "org": "업스테이지",
@@ -16751,7 +16894,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 216
+"id": 215
 },
 {
 "org": "업스테이지",
@@ -16826,7 +16969,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 217
+"id": 216
 },
 {
 "org": "업스테이지",
@@ -16902,7 +17045,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 218
+"id": 217
 },
 {
 "org": "업스테이지",
@@ -16986,7 +17129,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 219
+"id": 218
 },
 {
 "org": "업스테이지",
@@ -17056,7 +17199,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 220
+"id": 219
 },
 {
 "org": "업스테이지",
@@ -17134,7 +17277,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 221
+"id": 220
 },
 {
 "org": "에임시스템",
@@ -17220,7 +17363,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 222
+"id": 221
 },
 {
 "org": "올리브영",
@@ -17293,7 +17436,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 223
+"id": 222
 },
 {
 "org": "올리브영",
@@ -17366,7 +17509,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 224
+"id": 223
 },
 {
 "org": "올리브영",
@@ -17444,7 +17587,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 225
+"id": 224
 },
 {
 "org": "올리브영",
@@ -17523,7 +17666,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 226
+"id": 225
 },
 {
 "org": "올리브영",
@@ -17595,7 +17738,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 227
+"id": 226
 },
 {
 "org": "올리브영",
@@ -17669,7 +17812,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 228
+"id": 227
 },
 {
 "org": "올리브영",
@@ -17753,7 +17896,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 229
+"id": 228
 },
 {
 "org": "올리브영",
@@ -17826,7 +17969,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 230
+"id": 229
 },
 {
 "org": "올리브영",
@@ -17911,7 +18054,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 231
+"id": 230
 },
 {
 "org": "올리브영",
@@ -17992,7 +18135,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 232
+"id": 231
 },
 {
 "org": "올리브영",
@@ -18064,7 +18207,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 233
+"id": 232
 },
 {
 "org": "올리브영",
@@ -18153,7 +18296,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 234
+"id": 233
 },
 {
 "org": "올리브영",
@@ -18228,7 +18371,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 235
+"id": 234
 },
 {
 "org": "올리브영",
@@ -18300,7 +18443,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 236
+"id": 235
 },
 {
 "org": "올리브영",
@@ -18389,7 +18532,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 237
+"id": 236
 },
 {
 "org": "올리브영",
@@ -18461,7 +18604,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 238
+"id": 237
 },
 {
 "org": "올리브영",
@@ -18529,7 +18672,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 239
+"id": 238
 },
 {
 "org": "올리브영",
@@ -18595,7 +18738,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 240
+"id": 239
 },
 {
 "org": "올리브영",
@@ -18668,7 +18811,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 241
+"id": 240
 },
 {
 "org": "올리브영",
@@ -18743,7 +18886,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 242
+"id": 241
 },
 {
 "org": "올리브영",
@@ -18819,7 +18962,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 243
+"id": 242
 },
 {
 "org": "올리브영",
@@ -18897,7 +19040,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 244
+"id": 243
 },
 {
 "org": "올리브영",
@@ -18972,7 +19115,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 245
+"id": 244
 },
 {
 "org": "올리브영",
@@ -19048,7 +19191,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 246
+"id": 245
 },
 {
 "org": "올리브영",
@@ -19125,7 +19268,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 247
+"id": 246
 },
 {
 "org": "올리브영",
@@ -19204,7 +19347,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 248
+"id": 247
 },
 {
 "org": "올리브영",
@@ -19280,7 +19423,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 249
+"id": 248
 },
 {
 "org": "올리브영",
@@ -19346,7 +19489,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 250
+"id": 249
 },
 {
 "org": "올리브영",
@@ -19412,7 +19555,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 251
+"id": 250
 },
 {
 "org": "위시켓",
@@ -19456,13 +19599,16 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://wishket.ninehire.site/job_posting/PJVt9IO9",
+"url": "https://wishket.ninehire.site/job_posting/WqzDqGHI",
 "evidence": "직무명 일치",
 "memo": "",
 "official": true,
 "company_url": "https://wishket.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"python",
+"llm"
+],
 "intern": "",
 "mids": [
 "erp"
@@ -19471,6 +19617,94 @@
 "pm"
 ],
 "logo": "",
+"interview": true,
+"blind_rating": null,
+"blind_url": "",
+"blind_reviews": null,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 251
+},
+{
+"org": "위펀",
+"title": "AI Native QA 엔지니어 (테스트자동화/품질관리)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"DevOps",
+"백엔드",
+"프론트엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"식사·식대",
+"복지포인트",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "코딩테스트 있음",
+"stage_ev": "접 후 협의 &radic; 퍼니가 되는 여정 서류 심사 &rarr; 사전과제(코딩테스트) &rarr; 직무 interview ",
+"remote": false,
+"flex": true,
+"remote_ev": "",
+"flex_ev": "(매년 상품 업데이트) 든든한 업무환경 시차출퇴근제(오전 8시~10시 30분 출근) 강남역 3번 출구",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://wefun.ninehire.site/job_posting/skVWF9Cr",
+"evidence": "직무명 일치",
+"memo": "본사 개발&테크",
+"official": true,
+"company_url": "https://wefun.ninehire.site/recruit",
+"stages": [
+"코딩테스트",
+"과제전형"
+],
+"tech": [
+"java",
+"js",
+"spring",
+"react",
+"nextjs",
+"android",
+"ios",
+"rn",
+"junit"
+],
+"intern": "",
+"mids": [
+"qa"
+],
+"fams": [
+"qa"
+],
+"logo": "logos/org-67740bc387.png",
 "interview": false,
 "blind_rating": null,
 "blind_url": "",
@@ -20822,10 +21056,13 @@
 "IT기업"
 ],
 "roles": [
+"정보보안",
+"백엔드",
+"프론트엔드",
 "데이터·AI"
 ],
 "employment_type": "정규직",
-"career": "무관",
+"career": "경력",
 "regions": [
 "서울"
 ],
@@ -20856,18 +21093,23 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/nfGRQ4pm",
 "evidence": "직무명 일치",
 "memo": "AXGroup 개발",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
-"stages": [],
+"stages": [
+"포트폴리오"
+],
 "tech": [],
 "intern": "",
 "mids": [
+"be",
+"fe",
 "ml"
 ],
 "fams": [
+"dev",
 "data"
 ],
 "logo": "logos/org-0776b17de6.png",
@@ -20926,13 +21168,19 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/SmzLU9Pc",
 "evidence": "직무명 일치",
 "memo": "DevGroup 개발자",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"cpp",
+"swift",
+"wireless",
+"llm",
+"git"
+],
 "intern": "",
 "mids": [
 "seceng"
@@ -20965,7 +21213,7 @@
 "데이터·AI"
 ],
 "employment_type": "정규직",
-"career": "무관",
+"career": "경력",
 "regions": [
 "서울"
 ],
@@ -20996,13 +21244,19 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/WIivB1Bc",
 "evidence": "직무명 일치",
 "memo": "DevGroup 개발자",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"c",
+"cpp",
+"edr",
+"dlp",
+"llm"
+],
 "intern": "",
 "mids": [
 "seceng"
@@ -21064,7 +21318,7 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/dfmF7ijr",
 "evidence": "직무명 일치",
 "memo": "Sales Group 영업",
 "official": true,
@@ -21098,11 +21352,17 @@
 "IT기업"
 ],
 "roles": [
+"인프라",
+"시스템·서버",
+"정보보안",
+"클라우드",
+"DevOps",
 "백엔드",
-"프론트엔드"
+"프론트엔드",
+"DB·DBA"
 ],
 "employment_type": "정규직",
-"career": "무관",
+"career": "경력",
 "regions": [
 "서울"
 ],
@@ -21114,11 +21374,19 @@
 "lang_ev": "",
 "lang_cuts": [],
 "lang_cut_ev": "",
-"certs": [],
+"certs": [
+"정보처리기사",
+"정보보안기사"
+],
 "cert_req": [],
-"cert_pref": [],
-"cert_ev": "",
-"qual_notes": [],
+"cert_pref": [
+"정보처리기사",
+"정보보안기사"
+],
+"cert_ev": "보안 관련 자격증(CISSP, CISA, 정보처리기사, 정보보안기사 등)",
+"qual_notes": [
+"CISSP·CISA 자격"
+],
 "benefits": [],
 "has_pay": false,
 "pay_text": "",
@@ -21133,13 +21401,31 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/bt16FFZQ",
 "evidence": "직무명 일치",
 "memo": "DevGroup 개발자",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"java",
+"js",
+"ts",
+"spring",
+"react",
+"vue",
+"nextjs",
+"linux",
+"aws",
+"docker",
+"jenkins",
+"mysql",
+"redis",
+"kafka",
+"git"
+],
 "intern": "",
 "mids": [
 "be",
@@ -21169,7 +21455,8 @@
 "IT기업"
 ],
 "roles": [
-"정보보안"
+"정보보안",
+"백엔드"
 ],
 "employment_type": "정규직",
 "career": "무관",
@@ -21201,13 +21488,20 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/URu3q47C",
 "evidence": "직무명 일치",
 "memo": "TQ Group Engineer",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"python",
+"shell",
+"android",
+"ios",
+"edr",
+"jira"
+],
 "intern": "",
 "mids": [
 "app",
@@ -21237,6 +21531,9 @@
 "IT기업"
 ],
 "roles": [
+"시스템·서버",
+"정보보안",
+"클라우드",
 "백엔드",
 "데이터·AI"
 ],
@@ -21245,7 +21542,7 @@
 "regions": [
 "서울"
 ],
-"edu": "학력무관",
+"edu": "전문학사 이상",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -21272,13 +21569,22 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://inca.ninehire.site/job_posting/bsP92dU6",
+"url": "https://inca.ninehire.site/job_posting/ZuKVlDFX",
 "evidence": "직무명 일치",
 "memo": "AXGroup 악성코드분석대응",
 "official": true,
 "company_url": "https://inca.ninehire.site/recruit",
 "stages": [],
-"tech": [],
+"tech": [
+"python",
+"c",
+"cpp",
+"sql",
+"aws",
+"azure",
+"gcp",
+"tensorflow"
+],
 "intern": "",
 "mids": [
 "ml"
@@ -27657,11 +27963,14 @@
 "금융권"
 ],
 "roles": [
+"클라우드",
+"DevOps",
 "백엔드",
-"프론트엔드"
+"프론트엔드",
+"DB·DBA"
 ],
 "employment_type": "정규직",
-"career": "경력",
+"career": "무관",
 "regions": [
 "서울"
 ],
@@ -27678,29 +27987,42 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"식사·식대"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
 "stage_ev": "",
-"remote": false,
+"remote": true,
 "flex": false,
-"remote_ev": "",
+"remote_ev": "규칙 하에 재택일수 획득으로 매월 최대 8일 재택 가능 &bull; 연차는 임직원의 당연한 권리, 1년 동안",
 "flex_ev": "",
 "dl_type": "상시",
 "deadline": "",
 "sources": [
 "공식 채용관"
 ],
-"url": "https://paywork.ninehire.site/job_posting/LuKrtvzI",
+"url": "https://paywork.ninehire.site/job_posting/lWin0lDp",
 "evidence": "직무명 일치",
 "memo": "페이워크 개발",
 "official": true,
 "company_url": "https://paywork.ninehire.site/",
 "stages": [],
 "tech": [
+"js",
+"ts",
+"node",
 "react",
-"rn"
+"htmlcss",
+"android",
+"ios",
+"flutter",
+"rn",
+"aws",
+"mysql",
+"git",
+"jira"
 ],
 "intern": "",
 "mids": [
@@ -27998,7 +28320,10 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"건강검진·의료비",
+"통근버스·교통비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
@@ -28012,12 +28337,14 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://plaif.ninehire.site/job_posting/DIsIfFgs",
+"url": "https://plaif.ninehire.site/job_posting/7rgQ3wl7",
 "evidence": "직무명 일치",
 "memo": "Physical AI",
 "official": true,
 "company_url": "https://plaif.ninehire.site/recruit",
-"stages": [],
+"stages": [
+"포트폴리오"
+],
 "tech": [],
 "intern": "",
 "mids": [
@@ -28046,10 +28373,12 @@
 "중견·중소기업"
 ],
 "roles": [
-"시스템·서버"
+"시스템·서버",
+"네트워크",
+"백엔드"
 ],
 "employment_type": "정규직",
-"career": "무관",
+"career": "경력",
 "regions": [
 "경기"
 ],
@@ -28066,7 +28395,10 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"건강검진·의료비",
+"통근버스·교통비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
@@ -28080,13 +28412,21 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://plaif.ninehire.site/job_posting/DIsIfFgs",
+"url": "https://plaif.ninehire.site/job_posting/8HNvdgG4",
 "evidence": "직무명 일치",
 "memo": "Software",
 "official": true,
 "company_url": "https://plaif.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"python",
+"c",
+"cpp",
+"linux",
+"git"
+],
 "intern": "",
 "mids": [
 "sys"
@@ -28114,6 +28454,7 @@
 "중견·중소기업"
 ],
 "roles": [
+"백엔드",
 "데이터·AI"
 ],
 "employment_type": "정규직",
@@ -28121,7 +28462,7 @@
 "regions": [
 "경기"
 ],
-"edu": "학력무관",
+"edu": "석사·박사 필수",
 "lang": "무관",
 "lang_tests": [],
 "lang_req": [],
@@ -28134,7 +28475,10 @@
 "cert_pref": [],
 "cert_ev": "",
 "qual_notes": [],
-"benefits": [],
+"benefits": [
+"건강검진·의료비",
+"통근버스·교통비"
+],
 "has_pay": false,
 "pay_text": "",
 "stage": "미확인",
@@ -28148,18 +28492,25 @@
 "sources": [
 "공식 채용관"
 ],
-"url": "https://plaif.ninehire.site/job_posting/DIsIfFgs",
+"url": "https://plaif.ninehire.site/job_posting/UAOiUyyF",
 "evidence": "직무명 일치",
 "memo": "Physical AI",
 "official": true,
 "company_url": "https://plaif.ninehire.site/recruit",
-"stages": [],
-"tech": [],
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"python",
+"tensorflow"
+],
 "intern": "",
 "mids": [
+"be",
 "ml"
 ],
 "fams": [
+"dev",
 "data"
 ],
 "logo": "logos/org-7fd6316a8b.png",
