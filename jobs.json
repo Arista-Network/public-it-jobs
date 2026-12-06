@@ -5333,6 +5333,787 @@
 "id": 70
 },
 {
+"org": "KTC",
+"title": "[KTC] Nexacode_IT Comtor/QA",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"전산일반·IT운영"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "sation & Benefits ] One remote work day per month allowed Perfor",
+"flex_ev": "s and responsibilities) Flexible working hours available (e.g., mor",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/lmmPvcQD",
+"evidence": "직무명 일치",
+"memo": "IT Comtor/Project Manager/QA",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [],
+"intern": "",
+"mids": [
+"qa"
+],
+"fams": [
+"qa"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 71
+},
+{
+"org": "KTC",
+"title": "[KTC] Nexacode corp_Frontend Developer(Flutter)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드",
+"프론트엔드"
+],
+"employment_type": "무관",
+"career": "무관",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": false,
+"remote_ev": "sation & Benefits ] One remote work day per month allowed Perfor",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/igs0kJZV",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"swift",
+"flutter"
+],
+"intern": "",
+"mids": [
+"mobile"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 72
+},
+{
+"org": "KTC",
+"title": "[KTC] Nexacode corp_Backend Developer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드",
+"프론트엔드"
+],
+"employment_type": "무관",
+"career": "무관",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": false,
+"remote_ev": "sation & Benefits ] One remote work day per month allowed Perfor",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/IShoDkWt",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"js",
+"node"
+],
+"intern": "",
+"mids": [
+"be",
+"fe"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 73
+},
+{
+"org": "KTC",
+"title": "[KTC] Divii School_Full-Stack (MERN Stack)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"클라우드",
+"DevOps",
+"백엔드",
+"프론트엔드",
+"DB·DBA",
+"전산일반·IT운영"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "석사·박사 필수",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/ow0hjeWk",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"js",
+"node",
+"react",
+"nextjs",
+"aws",
+"mongodb",
+"git"
+],
+"intern": "",
+"mids": [
+"full"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 74
+},
+{
+"org": "KTC",
+"title": "[KTC] Divii School_Back-End (Node.js / Next.js)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드",
+"프론트엔드"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/2aAWrZV4",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"js",
+"node",
+"nextjs"
+],
+"intern": "",
+"mids": [
+"be",
+"fe"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 75
+},
+{
+"org": "KTC",
+"title": "[KTC] FPT Software Korea_Gen AI Consultant",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"클라우드",
+"백엔드",
+"데이터·AI",
+"전산일반·IT운영"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/a5wBcpvv",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"python",
+"aws",
+"azure",
+"gcp",
+"tensorflow",
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"ml",
+"cloud"
+],
+"fams": [
+"dev",
+"data",
+"infra"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 76
+},
+{
+"org": "KTC",
+"title": "[KTC] Logfi_App developer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드"
+],
+"employment_type": "무관",
+"career": "무관",
+"regions": [],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/il0ETRxD",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 77
+},
+{
+"org": "KTC",
+"title": "[KTC] SmarterBuild_MES(CMMS) developer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/CypilhNY",
+"evidence": "직무명 일치",
+"memo": "etc",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 78
+},
+{
+"org": "KTC",
+"title": "[KTC] SmarterBuild_Mendix(low-code) developer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/JymVczmN",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 79
+},
+{
+"org": "KTC",
+"title": "[KTC] Guideway Consulting_AI/Backend Developer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"클라우드",
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": false,
+"remote_ev": "무 형태) ] Vietnam-managed Remote work : Located District 7, HCM Cit",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/Pn2Bc1OT",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"python",
+"js",
+"node",
+"aws",
+"mongodb",
+"tensorflow",
+"llm",
+"mlops"
+],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 80
+},
+{
+"org": "KTC",
+"title": "[KTC] Camon Social_Full-stack Developer (Java, Spring Boot, VueJS)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"클라우드",
+"DevOps",
+"백엔드",
+"프론트엔드",
+"DB·DBA"
+],
+"employment_type": "무관",
+"career": "경력",
+"regions": [],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": false,
+"remote_ev": "무 형태) ] Vietnam-managed Remote Work: Located District 7, HCM City",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://ktc.ninehire.site/job_posting/Oxdzv5XH",
+"evidence": "직무명 일치",
+"memo": "Developer",
+"official": true,
+"company_url": "https://ktc.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"java",
+"js",
+"spring",
+"react",
+"vue",
+"flutter",
+"rn",
+"aws",
+"docker",
+"postgres",
+"mongodb",
+"git"
+],
+"intern": "",
+"mids": [
+"full"
+],
+"fams": [
+"dev"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 81
+},
+{
 "org": "구다이글로벌",
 "title": "[구다이글로벌] AI Engineer",
 "category": "중견·중소기업",
@@ -5408,7 +6189,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 71
+"id": 82
 },
 {
 "org": "구다이글로벌",
@@ -5481,7 +6262,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 72
+"id": 83
 },
 {
 "org": "구다이글로벌",
@@ -5561,7 +6342,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 73
+"id": 84
 },
 {
 "org": "구다이글로벌",
@@ -5638,7 +6419,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 74
+"id": 85
 },
 {
 "org": "구다이글로벌",
@@ -5727,7 +6508,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 75
+"id": 86
 },
 {
 "org": "넥스트증권",
@@ -5803,7 +6584,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 76
+"id": 87
 },
 {
 "org": "넥스트증권",
@@ -5880,7 +6661,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 77
+"id": 88
 },
 {
 "org": "넥스트증권",
@@ -5956,7 +6737,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 78
+"id": 89
 },
 {
 "org": "넥스트증권",
@@ -6031,7 +6812,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 79
+"id": 90
 },
 {
 "org": "넥스트증권",
@@ -6119,7 +6900,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 80
+"id": 91
 },
 {
 "org": "넥스트증권",
@@ -6200,7 +6981,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 81
+"id": 92
 },
 {
 "org": "넥스트증권",
@@ -6271,7 +7052,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 82
+"id": 93
 },
 {
 "org": "넥스트증권",
@@ -6347,7 +7128,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 83
+"id": 94
 },
 {
 "org": "넥스트증권",
@@ -6425,7 +7206,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 84
+"id": 95
 },
 {
 "org": "누아",
@@ -6496,7 +7277,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 85
+"id": 96
 },
 {
 "org": "누아",
@@ -6568,7 +7349,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 86
+"id": 97
 },
 {
 "org": "누아",
@@ -6654,7 +7435,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 87
+"id": 98
 },
 {
 "org": "누아",
@@ -6745,7 +7526,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 88
+"id": 99
 },
 {
 "org": "누아",
@@ -6822,7 +7603,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 89
+"id": 100
 },
 {
 "org": "누아",
@@ -6901,7 +7682,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 90
+"id": 101
 },
 {
 "org": "누아",
@@ -6975,7 +7756,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 91
+"id": 102
 },
 {
 "org": "누아",
@@ -7049,7 +7830,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 92
+"id": 103
 },
 {
 "org": "뉴빌리티",
@@ -7124,7 +7905,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 93
+"id": 104
 },
 {
 "org": "뉴빌리티",
@@ -7199,7 +7980,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 94
+"id": 105
 },
 {
 "org": "뉴빌리티",
@@ -7279,7 +8060,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 95
+"id": 106
 },
 {
 "org": "뉴빌리티",
@@ -7356,7 +8137,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 96
+"id": 107
 },
 {
 "org": "데이블",
@@ -7450,7 +8231,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 97
+"id": 108
 },
 {
 "org": "데이블",
@@ -7525,7 +8306,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 98
+"id": 109
 },
 {
 "org": "뒤끝",
@@ -7608,7 +8389,251 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 99
+"id": 110
+},
+{
+"org": "디든로보틱스",
+"title": "Backend Engineer - Robot Data Platform(주니어)",
+"category": "IT기업",
+"cats": [
+"IT기업"
+],
+"roles": [
+"인프라",
+"시스템·서버",
+"클라우드",
+"DevOps",
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울",
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "채용 프로세스 [서류 전형] > [1차 인터뷰] > [2차 인터뷰] > [처우협의] > [최종 합격] 기타 사항 각 전형별 결",
+"remote": false,
+"flex": true,
+"remote_ev": "",
+"flex_ev": "지식 혜택 및 복지 유연한 업무 문화 탄력근무제 운영 : 코어타임(11:00~16:00) 외에는 자",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://didenrobotics.ninehire.site/job_posting/wZCHic6l",
+"evidence": "직무명 일치",
+"memo": "소프트웨어부문 SW Framework",
+"official": true,
+"company_url": "https://didenrobotics.ninehire.site/recruit",
+"stages": [
+"코딩테스트 없음(면접·서류)"
+],
+"tech": [
+"java",
+"python",
+"c",
+"cpp",
+"scala",
+"aws",
+"docker",
+"k8s"
+],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "logos/org-7a679ee10c.png",
+"interview": true,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 111
+},
+{
+"org": "디든로보틱스",
+"title": "Frontend Engineer - Robot Data Platform(주니어)",
+"category": "IT기업",
+"cats": [
+"IT기업"
+],
+"roles": [
+"클라우드",
+"백엔드",
+"프론트엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울",
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "채용 프로세스 [서류 전형] > [1차 인터뷰] > [2차 인터뷰] > [처우협의] > [최종 합격] 기타 사항 각 전형별 결",
+"remote": false,
+"flex": true,
+"remote_ev": "",
+"flex_ev": "경험 혜택 및 복지 유연한 업무 문화 탄력근무제 운영 : 코어타임(11:00~16:00) 외에는 자",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://didenrobotics.ninehire.site/job_posting/8Hd69FgW",
+"evidence": "직무명 일치",
+"memo": "소프트웨어부문 SW Framework",
+"official": true,
+"company_url": "https://didenrobotics.ninehire.site/recruit",
+"stages": [
+"코딩테스트 없음(면접·서류)"
+],
+"tech": [
+"js",
+"ts",
+"react",
+"vue",
+"aws",
+"monitor"
+],
+"intern": "",
+"mids": [
+"fe"
+],
+"fams": [
+"dev"
+],
+"logo": "logos/org-7a679ee10c.png",
+"interview": true,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 112
+},
+{
+"org": "디든로보틱스",
+"title": "[Platform SW] Robot QA Engineer",
+"category": "IT기업",
+"cats": [
+"IT기업"
+],
+"roles": [
+"DevOps",
+"백엔드"
+],
+"employment_type": "정규직",
+"career": "무관",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [
+"영어 구사",
+"ISTQB 자격"
+],
+"benefits": [
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "채용 프로세스 [서류 전형] > [1차 인터뷰] > [2차 인터뷰] > [처우협의] > [최종 합격] 기타 사항 각 전형별 결",
+"remote": false,
+"flex": true,
+"remote_ev": "",
+"flex_ev": "신 분 혜택 및 복지 유연한 업무 문화 탄력근무제 운영 : 코어타임(11:00~16:00) 외에는 자",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://didenrobotics.ninehire.site/job_posting/MdPc00Jm",
+"evidence": "직무명 일치",
+"memo": "소프트웨어부문 SW Framework",
+"official": true,
+"company_url": "https://didenrobotics.ninehire.site/recruit",
+"stages": [
+"코딩테스트 없음(면접·서류)"
+],
+"tech": [
+"python",
+"shell",
+"linux",
+"junit"
+],
+"intern": "",
+"mids": [
+"qa"
+],
+"fams": [
+"qa"
+],
+"logo": "logos/org-7a679ee10c.png",
+"interview": true,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [
+"nocut"
+],
+"lang_cut_text": "",
+"dday": null,
+"id": 113
 },
 {
 "org": "로그프레소",
@@ -7690,7 +8715,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 100
+"id": 114
 },
 {
 "org": "로그프레소",
@@ -7765,7 +8790,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 101
+"id": 115
 },
 {
 "org": "로그프레소",
@@ -7837,7 +8862,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 102
+"id": 116
 },
 {
 "org": "로그프레소",
@@ -7912,7 +8937,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 103
+"id": 117
 },
 {
 "org": "로그프레소",
@@ -7987,7 +9012,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 104
+"id": 118
 },
 {
 "org": "뤼튼",
@@ -8062,7 +9087,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 105
+"id": 119
 },
 {
 "org": "뤼튼",
@@ -8131,7 +9156,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 106
+"id": 120
 },
 {
 "org": "뤼튼",
@@ -8196,7 +9221,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 107
+"id": 121
 },
 {
 "org": "뤼튼",
@@ -8271,7 +9296,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 108
+"id": 122
 },
 {
 "org": "뤼튼",
@@ -8346,7 +9371,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 109
+"id": 123
 },
 {
 "org": "뤼튼",
@@ -8425,7 +9450,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 110
+"id": 124
 },
 {
 "org": "뤼튼",
@@ -8488,7 +9513,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 111
+"id": 125
 },
 {
 "org": "뤼튼",
@@ -8557,7 +9582,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 112
+"id": 126
 },
 {
 "org": "뤼튼",
@@ -8624,7 +9649,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 113
+"id": 127
 },
 {
 "org": "리벨리온",
@@ -8695,7 +9720,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 114
+"id": 128
 },
 {
 "org": "리벨리온",
@@ -8766,7 +9791,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 115
+"id": 129
 },
 {
 "org": "리벨리온",
@@ -8838,7 +9863,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 116
+"id": 130
 },
 {
 "org": "리벨리온",
@@ -8917,7 +9942,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 117
+"id": 131
 },
 {
 "org": "리벨리온",
@@ -8987,7 +10012,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 118
+"id": 132
 },
 {
 "org": "리벨리온",
@@ -9053,7 +10078,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 119
+"id": 133
 },
 {
 "org": "리벨리온",
@@ -9127,7 +10152,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 120
+"id": 134
 },
 {
 "org": "리벨리온",
@@ -9208,7 +10233,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 121
+"id": 135
 },
 {
 "org": "리벨리온",
@@ -9273,7 +10298,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 122
+"id": 136
 },
 {
 "org": "리벨리온",
@@ -9339,7 +10364,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 123
+"id": 137
 },
 {
 "org": "리벨리온",
@@ -9421,7 +10446,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 124
+"id": 138
 },
 {
 "org": "리벨리온",
@@ -9485,7 +10510,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 125
+"id": 139
 },
 {
 "org": "리벨리온",
@@ -9548,7 +10573,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 126
+"id": 140
 },
 {
 "org": "리벨리온",
@@ -9611,7 +10636,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 127
+"id": 141
 },
 {
 "org": "리벨리온",
@@ -9675,7 +10700,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 128
+"id": 142
 },
 {
 "org": "리벨리온",
@@ -9742,7 +10767,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 129
+"id": 143
 },
 {
 "org": "리벨리온",
@@ -9810,7 +10835,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 130
+"id": 144
 },
 {
 "org": "리벨리온",
@@ -9889,7 +10914,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 131
+"id": 145
 },
 {
 "org": "링크알파",
@@ -9975,7 +11000,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 132
+"id": 146
 },
 {
 "org": "링크알파",
@@ -10055,7 +11080,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 133
+"id": 147
 },
 {
 "org": "링크알파",
@@ -10131,7 +11156,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 134
+"id": 148
 },
 {
 "org": "링크알파",
@@ -10217,7 +11242,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 135
+"id": 149
 },
 {
 "org": "링크알파",
@@ -10293,7 +11318,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 136
+"id": 150
 },
 {
 "org": "링크알파",
@@ -10364,7 +11389,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 137
+"id": 151
 },
 {
 "org": "링크알파",
@@ -10434,7 +11459,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 138
+"id": 152
 },
 {
 "org": "링크알파",
@@ -10520,7 +11545,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 139
+"id": 153
 },
 {
 "org": "마키나락스",
@@ -10583,7 +11608,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 140
+"id": 154
 },
 {
 "org": "마키나락스",
@@ -10661,7 +11686,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 141
+"id": 155
 },
 {
 "org": "마키나락스",
@@ -10737,7 +11762,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 142
+"id": 156
 },
 {
 "org": "마키나락스",
@@ -10802,7 +11827,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 143
+"id": 157
 },
 {
 "org": "마키나락스",
@@ -10870,7 +11895,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 144
+"id": 158
 },
 {
 "org": "마키나락스",
@@ -10937,7 +11962,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 145
+"id": 159
 },
 {
 "org": "마키나락스",
@@ -11003,7 +12028,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 146
+"id": 160
 },
 {
 "org": "마키나락스",
@@ -11070,7 +12095,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 147
+"id": 161
 },
 {
 "org": "마키나락스",
@@ -11146,7 +12171,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 148
+"id": 162
 },
 {
 "org": "마키나락스",
@@ -11218,7 +12243,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 149
+"id": 163
 },
 {
 "org": "마키나락스",
@@ -11298,7 +12323,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 150
+"id": 164
 },
 {
 "org": "마키나락스",
@@ -11370,7 +12395,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 151
+"id": 165
 },
 {
 "org": "메라키플레이스",
@@ -11465,7 +12490,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 152
+"id": 166
 },
 {
 "org": "메라키플레이스",
@@ -11561,7 +12586,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 153
+"id": 167
 },
 {
 "org": "모레",
@@ -11638,7 +12663,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 154
+"id": 168
 },
 {
 "org": "모레",
@@ -11712,7 +12737,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 155
+"id": 169
 },
 {
 "org": "모레",
@@ -11791,7 +12816,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 156
+"id": 170
 },
 {
 "org": "모레",
@@ -11867,7 +12892,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 157
+"id": 171
 },
 {
 "org": "모레",
@@ -11942,7 +12967,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 158
+"id": 172
 },
 {
 "org": "모레",
@@ -12018,7 +13043,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 159
+"id": 173
 },
 {
 "org": "모레",
@@ -12103,7 +13128,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 160
+"id": 174
 },
 {
 "org": "모비어스",
@@ -12177,7 +13202,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 161
+"id": 175
 },
 {
 "org": "모빌테크",
@@ -12249,7 +13274,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 162
+"id": 176
 },
 {
 "org": "모빌테크",
@@ -12324,7 +13349,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 163
+"id": 177
 },
 {
 "org": "모빌테크",
@@ -12399,7 +13424,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 164
+"id": 178
 },
 {
 "org": "무신사",
@@ -12486,7 +13511,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 165
+"id": 179
 },
 {
 "org": "무신사",
@@ -12550,7 +13575,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 166
+"id": 180
 },
 {
 "org": "무신사",
@@ -12624,7 +13649,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 167
+"id": 181
 },
 {
 "org": "무신사",
@@ -12705,7 +13730,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 168
+"id": 182
 },
 {
 "org": "무신사",
@@ -12773,7 +13798,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 169
+"id": 183
 },
 {
 "org": "무신사",
@@ -12839,7 +13864,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 170
+"id": 184
 },
 {
 "org": "무신사",
@@ -12920,7 +13945,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 171
+"id": 185
 },
 {
 "org": "무신사",
@@ -12998,7 +14023,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 172
+"id": 186
 },
 {
 "org": "무신사",
@@ -13066,7 +14091,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 173
+"id": 187
 },
 {
 "org": "무신사",
@@ -13142,7 +14167,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 174
+"id": 188
 },
 {
 "org": "무신사",
@@ -13218,7 +14243,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 175
+"id": 189
 },
 {
 "org": "무신사",
@@ -13289,7 +14314,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 176
+"id": 190
 },
 {
 "org": "무신사",
@@ -13358,7 +14383,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 177
+"id": 191
 },
 {
 "org": "무신사",
@@ -13427,7 +14452,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 178
+"id": 192
 },
 {
 "org": "무신사",
@@ -13508,7 +14533,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 179
+"id": 193
 },
 {
 "org": "무신사",
@@ -13588,7 +14613,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 180
+"id": 194
 },
 {
 "org": "무신사",
@@ -13664,7 +14689,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 181
+"id": 195
 },
 {
 "org": "무신사",
@@ -13728,7 +14753,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 182
+"id": 196
 },
 {
 "org": "버즈빌",
@@ -13807,7 +14832,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 183
+"id": 197
 },
 {
 "org": "버즈빌",
@@ -13882,7 +14907,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 184
+"id": 198
 },
 {
 "org": "버즈빌",
@@ -13972,7 +14997,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 185
+"id": 199
 },
 {
 "org": "버즈빌",
@@ -14067,7 +15092,87 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 186
+"id": 200
+},
+{
+"org": "비트망고",
+"title": "[비트망고] 서버 프로그래머 (Data Engineer)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"클라우드",
+"백엔드",
+"프론트엔드",
+"데이터·AI",
+"DB·DBA"
+],
+"employment_type": "무관",
+"career": "무관",
+"regions": [
+"경기"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://bitmango.ninehire.site/job_posting/eqjsQlEw",
+"evidence": "직무명 일치",
+"memo": "비트망고 Programmer",
+"official": true,
+"company_url": "https://bitmango.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"python",
+"js",
+"sql",
+"shell",
+"htmlcss",
+"aws",
+"mysql",
+"postgres",
+"airflow",
+"llm"
+],
+"intern": "",
+"mids": [
+"de"
+],
+"fams": [
+"data"
+],
+"logo": "logos/org-8845f3c820.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 201
 },
 {
 "org": "서북",
@@ -14135,7 +15240,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 187
+"id": 202
 },
 {
 "org": "숨고",
@@ -14214,7 +15319,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 188
+"id": 203
 },
 {
 "org": "숨고",
@@ -14307,7 +15412,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 189
+"id": 204
 },
 {
 "org": "숨고",
@@ -14377,7 +15482,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 190
+"id": 205
 },
 {
 "org": "알스퀘어",
@@ -14450,7 +15555,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 191
+"id": 206
 },
 {
 "org": "알스퀘어",
@@ -14517,7 +15622,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 192
+"id": 207
 },
 {
 "org": "업스테이지",
@@ -14585,7 +15690,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 193
+"id": 208
 },
 {
 "org": "업스테이지",
@@ -14652,7 +15757,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 194
+"id": 209
 },
 {
 "org": "업스테이지",
@@ -14719,7 +15824,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 195
+"id": 210
 },
 {
 "org": "업스테이지",
@@ -14790,7 +15895,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 196
+"id": 211
 },
 {
 "org": "업스테이지",
@@ -14864,7 +15969,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 197
+"id": 212
 },
 {
 "org": "업스테이지",
@@ -14946,7 +16051,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 198
+"id": 213
 },
 {
 "org": "업스테이지",
@@ -15029,7 +16134,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 199
+"id": 214
 },
 {
 "org": "업스테이지",
@@ -15094,7 +16199,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 200
+"id": 215
 },
 {
 "org": "업스테이지",
@@ -15168,7 +16273,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 201
+"id": 216
 },
 {
 "org": "업스테이지",
@@ -15235,7 +16340,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 202
+"id": 217
 },
 {
 "org": "업스테이지",
@@ -15312,7 +16417,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 203
+"id": 218
 },
 {
 "org": "업스테이지",
@@ -15386,7 +16491,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 204
+"id": 219
 },
 {
 "org": "업스테이지",
@@ -15455,7 +16560,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 205
+"id": 220
 },
 {
 "org": "업스테이지",
@@ -15523,7 +16628,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 206
+"id": 221
 },
 {
 "org": "업스테이지",
@@ -15598,7 +16703,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 207
+"id": 222
 },
 {
 "org": "업스테이지",
@@ -15690,7 +16795,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 208
+"id": 223
 },
 {
 "org": "업스테이지",
@@ -15776,7 +16881,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 209
+"id": 224
 },
 {
 "org": "업스테이지",
@@ -15868,7 +16973,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 210
+"id": 225
 },
 {
 "org": "업스테이지",
@@ -15957,7 +17062,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 211
+"id": 226
 },
 {
 "org": "업스테이지",
@@ -16036,7 +17141,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 212
+"id": 227
 },
 {
 "org": "업스테이지",
@@ -16105,7 +17210,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 213
+"id": 228
 },
 {
 "org": "업스테이지",
@@ -16178,7 +17283,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 214
+"id": 229
 },
 {
 "org": "업스테이지",
@@ -16249,7 +17354,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 215
+"id": 230
 },
 {
 "org": "업스테이지",
@@ -16321,7 +17426,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 216
+"id": 231
 },
 {
 "org": "업스테이지",
@@ -16394,7 +17499,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 217
+"id": 232
 },
 {
 "org": "업스테이지",
@@ -16475,7 +17580,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 218
+"id": 233
 },
 {
 "org": "업스테이지",
@@ -16542,7 +17647,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 219
+"id": 234
 },
 {
 "org": "업스테이지",
@@ -16617,7 +17722,169 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 220
+"id": 235
+},
+{
+"org": "에고이즘",
+"title": "[그로스팀] AX Engineer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"시스템·서버",
+"클라우드",
+"백엔드",
+"프론트엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://egoidsm.ninehire.site/job_posting/iq0Jfxvs",
+"evidence": "본문 직무기술서",
+"memo": "그로스팀 개발",
+"official": true,
+"company_url": "https://egoidsm.ninehire.site/recruit",
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"js",
+"ts",
+"node",
+"nextjs",
+"aws",
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"fe",
+"ml"
+],
+"fams": [
+"dev",
+"data"
+],
+"logo": "logos/org-1df9ba09cc.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 236
+},
+{
+"org": "에이아이트릭스",
+"title": "HAX Infra Data Engineer",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"정보보안",
+"데이터·AI",
+"DB·DBA",
+"전산일반·IT운영"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [
+"영어 커뮤니케이션"
+],
+"benefits": [],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "7~11시 자율 출근, 월 단위 유연 근무 재택 근무제: 주 최대 2회 재택 근무 주말 근무 시: 별도",
+"flex_ev": "근로시간제: 7~11시 자율 출근, 월 단위 유연 근무 재택 근무제: 주 최대 2회 재택 근무 주말 근무",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://aitrics.ninehire.site/job_posting/A0ZMg9En",
+"evidence": "직무명 일치",
+"memo": "Engineering",
+"official": true,
+"company_url": "https://aitrics.ninehire.site/recruit",
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"sql",
+"oracle",
+"mysql",
+"mssql",
+"kafka"
+],
+"intern": "",
+"mids": [
+"de"
+],
+"fams": [
+"data"
+],
+"logo": "",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [
+"nocut"
+],
+"lang_cut_text": "",
+"dday": null,
+"id": 237
 },
 {
 "org": "에임시스템",
@@ -16700,7 +17967,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 221
+"id": 238
 },
 {
 "org": "올리브영",
@@ -16770,7 +18037,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 222
+"id": 239
 },
 {
 "org": "올리브영",
@@ -16840,7 +18107,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 223
+"id": 240
 },
 {
 "org": "올리브영",
@@ -16915,7 +18182,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 224
+"id": 241
 },
 {
 "org": "올리브영",
@@ -16991,7 +18258,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 225
+"id": 242
 },
 {
 "org": "올리브영",
@@ -17060,7 +18327,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 226
+"id": 243
 },
 {
 "org": "올리브영",
@@ -17131,7 +18398,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 227
+"id": 244
 },
 {
 "org": "올리브영",
@@ -17212,7 +18479,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 228
+"id": 245
 },
 {
 "org": "올리브영",
@@ -17282,7 +18549,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 229
+"id": 246
 },
 {
 "org": "올리브영",
@@ -17364,7 +18631,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 230
+"id": 247
 },
 {
 "org": "올리브영",
@@ -17442,7 +18709,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 231
+"id": 248
 },
 {
 "org": "올리브영",
@@ -17511,7 +18778,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 232
+"id": 249
 },
 {
 "org": "올리브영",
@@ -17597,7 +18864,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 233
+"id": 250
 },
 {
 "org": "올리브영",
@@ -17669,7 +18936,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 234
+"id": 251
 },
 {
 "org": "올리브영",
@@ -17738,7 +19005,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 235
+"id": 252
 },
 {
 "org": "올리브영",
@@ -17824,7 +19091,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 236
+"id": 253
 },
 {
 "org": "올리브영",
@@ -17893,7 +19160,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 237
+"id": 254
 },
 {
 "org": "올리브영",
@@ -17958,7 +19225,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 238
+"id": 255
 },
 {
 "org": "올리브영",
@@ -18021,7 +19288,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 239
+"id": 256
 },
 {
 "org": "올리브영",
@@ -18091,7 +19358,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 240
+"id": 257
 },
 {
 "org": "올리브영",
@@ -18163,7 +19430,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 241
+"id": 258
 },
 {
 "org": "올리브영",
@@ -18236,7 +19503,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 242
+"id": 259
 },
 {
 "org": "올리브영",
@@ -18311,7 +19578,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 243
+"id": 260
 },
 {
 "org": "올리브영",
@@ -18383,7 +19650,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 244
+"id": 261
 },
 {
 "org": "올리브영",
@@ -18456,7 +19723,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 245
+"id": 262
 },
 {
 "org": "올리브영",
@@ -18530,7 +19797,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 246
+"id": 263
 },
 {
 "org": "올리브영",
@@ -18606,7 +19873,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 247
+"id": 264
 },
 {
 "org": "올리브영",
@@ -18679,7 +19946,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 248
+"id": 265
 },
 {
 "org": "올리브영",
@@ -18742,7 +20009,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 249
+"id": 266
 },
 {
 "org": "올리브영",
@@ -18805,7 +20072,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 250
+"id": 267
 },
 {
 "org": "위시켓",
@@ -18873,7 +20140,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 251
+"id": 268
 },
 {
 "org": "위펀",
@@ -18958,7 +20225,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 252
+"id": 269
 },
 {
 "org": "인터엑스",
@@ -19033,7 +20300,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 253
+"id": 270
 },
 {
 "org": "인터엑스",
@@ -19106,7 +20373,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 254
+"id": 271
 },
 {
 "org": "인터엑스",
@@ -19186,7 +20453,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 255
+"id": 272
 },
 {
 "org": "인터엑스",
@@ -19263,7 +20530,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 256
+"id": 273
 },
 {
 "org": "인터엑스",
@@ -19345,7 +20612,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 257
+"id": 274
 },
 {
 "org": "인터엑스",
@@ -19421,7 +20688,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 258
+"id": 275
 },
 {
 "org": "인터엑스",
@@ -19502,7 +20769,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 259
+"id": 276
 },
 {
 "org": "인터엑스",
@@ -19576,7 +20843,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 260
+"id": 277
 },
 {
 "org": "인터엑스",
@@ -19654,7 +20921,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 261
+"id": 278
 },
 {
 "org": "인터엑스",
@@ -19741,7 +21008,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 262
+"id": 279
 },
 {
 "org": "인터엑스",
@@ -19831,7 +21098,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 263
+"id": 280
 },
 {
 "org": "인터엑스",
@@ -19914,7 +21181,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 264
+"id": 281
 },
 {
 "org": "인터엑스",
@@ -19998,7 +21265,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 265
+"id": 282
 },
 {
 "org": "인터엑스",
@@ -20074,7 +21341,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 266
+"id": 283
 },
 {
 "org": "인터엑스",
@@ -20156,7 +21423,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 267
+"id": 284
 },
 {
 "org": "인터엑스",
@@ -20242,7 +21509,721 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 268
+"id": 285
+},
+{
+"org": "인핸스",
+"title": "Product Engineer (AgentOS)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"백엔드",
+"데이터·AI",
+"DB·DBA"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/lmcr593g",
+"evidence": "직무명 일치",
+"memo": "Engineering",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"spring",
+"django",
+"oracle",
+"mysql",
+"postgres",
+"spark",
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"ml",
+"sys"
+],
+"fams": [
+"dev",
+"data",
+"infra"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 286
+},
+{
+"org": "인핸스",
+"title": "[대전/계약직] AI 도면 데이터 검수 담당자",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "계약직",
+"career": "경력",
+"regions": [
+"대전"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "시설이 좋은 신사옥 사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/FGI8ieu3",
+"evidence": "직무명 일치",
+"memo": "Solutions",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"ml"
+],
+"fams": [
+"dev",
+"data"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 287
+},
+{
+"org": "인핸스",
+"title": "Data Solutions Manager",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [
+"외국어 활용 가능"
+],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/L1iQ16Nj",
+"evidence": "직무명 일치",
+"memo": "Product",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [
+"포트폴리오"
+],
+"tech": [
+"llm"
+],
+"intern": "",
+"mids": [
+"ml"
+],
+"fams": [
+"data"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [
+"nocut"
+],
+"lang_cut_text": "",
+"dday": null,
+"id": 288
+},
+{
+"org": "인핸스",
+"title": "AX Product Owner (AI Native Builder)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "시설이 좋은 신사옥 사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/nsYIqBcJ",
+"evidence": "직무명 일치",
+"memo": "Corporate",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [
+"과제전형"
+],
+"tech": [
+"llm",
+"erp"
+],
+"intern": "",
+"mids": [
+"be",
+"ml"
+],
+"fams": [
+"dev",
+"data"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 289
+},
+{
+"org": "인핸스",
+"title": "Operation Engineer (5년 이상)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"시스템·서버",
+"VDI·가상화",
+"네트워크",
+"클라우드",
+"DevOps",
+"백엔드",
+"데이터·AI",
+"DB·DBA"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/Lf8u03Cb",
+"evidence": "본문 직무기술서",
+"memo": "Engineering",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"python",
+"linux",
+"docker",
+"k8s",
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"ml",
+"sys"
+],
+"fams": [
+"dev",
+"data",
+"infra"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 290
+},
+{
+"org": "인핸스",
+"title": "Technical Solutions Architect (7년이상)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"클라우드",
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/fneEmFt6",
+"evidence": "직무명 일치",
+"memo": "Business",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"aws",
+"azure",
+"gcp",
+"docker",
+"k8s",
+"llm"
+],
+"intern": "",
+"mids": [
+"be",
+"ml",
+"sys"
+],
+"fams": [
+"dev",
+"data",
+"infra"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 291
+},
+{
+"org": "인핸스",
+"title": "Tech Sales Manager (해외)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"클라우드",
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [
+"영어 가능"
+],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "시설이 좋은 신사옥 사무실에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/LO9zYbRJ",
+"evidence": "본문 직무기술서",
+"memo": "Business",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"llm",
+"erp"
+],
+"intern": "",
+"mids": [
+"be",
+"ml",
+"sys"
+],
+"fams": [
+"dev",
+"data",
+"infra"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [
+"nocut"
+],
+"lang_cut_text": "",
+"dday": null,
+"id": 292
+},
+{
+"org": "인핸스",
+"title": "Security Operations Lead",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"네트워크",
+"정보보안",
+"클라우드",
+"백엔드",
+"데이터·AI"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/SB6p8xIK",
+"evidence": "직무명 일치",
+"memo": "Engineering",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"shell",
+"linux",
+"k8s",
+"cisco",
+"juniper",
+"firewall",
+"llm"
+],
+"intern": "",
+"mids": [
+"soc"
+],
+"fams": [
+"sec"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 293
+},
+{
+"org": "인핸스",
+"title": "AI Backend Engineer (Document AI)",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"백엔드",
+"프론트엔드",
+"데이터·AI",
+"DB·DBA"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"자기계발·교육비",
+"건강검진·의료비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "미확인",
+"stage_ev": "",
+"remote": true,
+"flex": true,
+"remote_ev": "은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균형을 위해 자율",
+"flex_ev": "위치한 시설이 좋은 사옥에서 근무합니다. 자율 출퇴근제 및 재택근무 시행 : 업무 효율성과 개인 생활의 균",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://enhanscareer.ninehire.site/job_posting/HiSWOgXe",
+"evidence": "직무명 일치",
+"memo": "Engineering",
+"official": true,
+"company_url": "https://enhanscareer.ninehire.site/recruit",
+"stages": [],
+"tech": [
+"sql",
+"llm"
+],
+"intern": "",
+"mids": [
+"be"
+],
+"fams": [
+"dev"
+],
+"logo": "logos/org-9d7de03057.png",
+"interview": false,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 294
 },
 {
 "org": "잉카인터넷",
@@ -20315,7 +22296,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 269
+"id": 295
 },
 {
 "org": "잉카인터넷",
@@ -20388,7 +22369,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 270
+"id": 296
 },
 {
 "org": "잉카인터넷",
@@ -20461,7 +22442,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 271
+"id": 297
 },
 {
 "org": "잉카인터넷",
@@ -20526,7 +22507,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 272
+"id": 298
 },
 {
 "org": "잉카인터넷",
@@ -20626,7 +22607,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 273
+"id": 299
 },
 {
 "org": "잉카인터넷",
@@ -20699,7 +22680,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 274
+"id": 300
 },
 {
 "org": "잉카인터넷",
@@ -20777,7 +22758,81 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 275
+"id": 301
+},
+{
+"org": "자이온",
+"title": "[주식회사 자이온]스토리지 엔지니어 채용 건",
+"category": "중견·중소기업",
+"cats": [
+"중견·중소기업"
+],
+"roles": [
+"인프라",
+"시스템·서버",
+"VDI·가상화",
+"네트워크"
+],
+"employment_type": "정규직",
+"career": "경력",
+"regions": [
+"서울"
+],
+"edu": "학력무관",
+"lang": "무관",
+"lang_tests": [],
+"lang_req": [],
+"lang_pref": [],
+"lang_ev": "",
+"lang_cuts": [],
+"lang_cut_ev": "",
+"certs": [],
+"cert_req": [],
+"cert_pref": [],
+"cert_ev": "",
+"qual_notes": [],
+"benefits": [
+"통근버스·교통비"
+],
+"has_pay": false,
+"pay_text": "",
+"stage": "코딩테스트 없음(면접·서류)",
+"stage_ev": "전형 절차 서류 전형 〉 1차 면접 〉 2차 면접 〉 최종 합격 ※ 면접일정은 합격자에 한해 추후에 전달드립니다. ※ 일부 절",
+"remote": false,
+"flex": false,
+"remote_ev": "",
+"flex_ev": "",
+"dl_type": "상시",
+"deadline": "",
+"sources": [
+"공식 채용관"
+],
+"url": "https://xaionrecruit.ninehire.site/job_posting/fztwZSTW",
+"evidence": "직무명 일치",
+"memo": "주식회사 자이온 IT",
+"official": true,
+"company_url": "https://xaionrecruit.ninehire.site/recruit",
+"stages": [
+"코딩테스트 없음(면접·서류)"
+],
+"tech": [],
+"intern": "",
+"mids": [
+"sys",
+"net",
+"vdi"
+],
+"fams": [
+"infra"
+],
+"logo": "",
+"interview": true,
+"post_url": "",
+"attach": [],
+"lang_cut_b": [],
+"lang_cut_text": "",
+"dday": null,
+"id": 302
 },
 {
 "org": "주성엔지니어링",
@@ -20842,7 +22897,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 276
+"id": 303
 },
 {
 "org": "직방",
@@ -20910,7 +22965,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 277
+"id": 304
 },
 {
 "org": "직방",
@@ -20982,7 +23037,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 278
+"id": 305
 },
 {
 "org": "카카오모빌리티",
@@ -21056,7 +23111,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 279
+"id": 306
 },
 {
 "org": "카카오모빌리티",
@@ -21132,7 +23187,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 280
+"id": 307
 },
 {
 "org": "카카오모빌리티",
@@ -21207,7 +23262,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 281
+"id": 308
 },
 {
 "org": "카카오모빌리티",
@@ -21282,7 +23337,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 282
+"id": 309
 },
 {
 "org": "카카오모빌리티",
@@ -21365,7 +23420,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 283
+"id": 310
 },
 {
 "org": "카카오모빌리티",
@@ -21439,7 +23494,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 284
+"id": 311
 },
 {
 "org": "카카오모빌리티",
@@ -21517,7 +23572,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 285
+"id": 312
 },
 {
 "org": "카카오엔터프라이즈",
@@ -21599,7 +23654,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 286
+"id": 313
 },
 {
 "org": "카카오엔터프라이즈",
@@ -21677,7 +23732,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 287
+"id": 314
 },
 {
 "org": "카카오엔터프라이즈",
@@ -21767,7 +23822,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 288
+"id": 315
 },
 {
 "org": "카카오엔터프라이즈",
@@ -21836,7 +23891,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 289
+"id": 316
 },
 {
 "org": "카카오엔터프라이즈",
@@ -21930,7 +23985,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 290
+"id": 317
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22011,7 +24066,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 291
+"id": 318
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22095,7 +24150,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 292
+"id": 319
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22168,7 +24223,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 293
+"id": 320
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22248,7 +24303,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 294
+"id": 321
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22337,7 +24392,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 295
+"id": 322
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22410,7 +24465,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 296
+"id": 323
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22482,7 +24537,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 297
+"id": 324
 },
 {
 "org": "카카오엔터프라이즈",
@@ -22556,7 +24611,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 298
+"id": 325
 },
 {
 "org": "카카오페이",
@@ -22637,7 +24692,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 299
+"id": 326
 },
 {
 "org": "카카오페이",
@@ -22702,7 +24757,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 300
+"id": 327
 },
 {
 "org": "카카오페이",
@@ -22765,7 +24820,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 301
+"id": 328
 },
 {
 "org": "카카오페이",
@@ -22845,7 +24900,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 302
+"id": 329
 },
 {
 "org": "카카오페이",
@@ -22911,7 +24966,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 303
+"id": 330
 },
 {
 "org": "카카오페이",
@@ -22985,7 +25040,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 304
+"id": 331
 },
 {
 "org": "카카오페이",
@@ -23049,7 +25104,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 305
+"id": 332
 },
 {
 "org": "커넥티브",
@@ -23116,7 +25171,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 306
+"id": 333
 },
 {
 "org": "커넥티브",
@@ -23183,7 +25238,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 307
+"id": 334
 },
 {
 "org": "커넥티브",
@@ -23252,7 +25307,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 308
+"id": 335
 },
 {
 "org": "커넥티브",
@@ -23333,7 +25388,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 309
+"id": 336
 },
 {
 "org": "커넥티브",
@@ -23411,7 +25466,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 310
+"id": 337
 },
 {
 "org": "커넥티브",
@@ -23480,7 +25535,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 311
+"id": 338
 },
 {
 "org": "컬리",
@@ -23544,7 +25599,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 312
+"id": 339
 },
 {
 "org": "컬리",
@@ -23608,7 +25663,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 313
+"id": 340
 },
 {
 "org": "컬리",
@@ -23672,7 +25727,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 314
+"id": 341
 },
 {
 "org": "컬리",
@@ -23747,7 +25802,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 315
+"id": 342
 },
 {
 "org": "컬리",
@@ -23830,7 +25885,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 316
+"id": 343
 },
 {
 "org": "컬리",
@@ -23912,7 +25967,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 317
+"id": 344
 },
 {
 "org": "컬리",
@@ -23994,7 +26049,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 318
+"id": 345
 },
 {
 "org": "컬리",
@@ -24058,7 +26113,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 319
+"id": 346
 },
 {
 "org": "컬리",
@@ -24133,7 +26188,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 320
+"id": 347
 },
 {
 "org": "컬리",
@@ -24212,7 +26267,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 321
+"id": 348
 },
 {
 "org": "컬리",
@@ -24291,7 +26346,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 322
+"id": 349
 },
 {
 "org": "컬리",
@@ -24374,7 +26429,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 323
+"id": 350
 },
 {
 "org": "컬리",
@@ -24457,7 +26512,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 324
+"id": 351
 },
 {
 "org": "컬리",
@@ -24538,7 +26593,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 325
+"id": 352
 },
 {
 "org": "컬리",
@@ -24612,7 +26667,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 326
+"id": 353
 },
 {
 "org": "컬리",
@@ -24687,7 +26742,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 327
+"id": 354
 },
 {
 "org": "컬리",
@@ -24763,7 +26818,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 328
+"id": 355
 },
 {
 "org": "컬리",
@@ -24844,7 +26899,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 329
+"id": 356
 },
 {
 "org": "컬리",
@@ -24908,7 +26963,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 330
+"id": 357
 },
 {
 "org": "컬리",
@@ -24986,7 +27041,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 331
+"id": 358
 },
 {
 "org": "코나아이",
@@ -25055,7 +27110,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 332
+"id": 359
 },
 {
 "org": "코나아이",
@@ -25137,7 +27192,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 333
+"id": 360
 },
 {
 "org": "크라우드웍스",
@@ -25215,7 +27270,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 334
+"id": 361
 },
 {
 "org": "크라우드웍스",
@@ -25288,7 +27343,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 335
+"id": 362
 },
 {
 "org": "크라우드웍스",
@@ -25361,7 +27416,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 336
+"id": 363
 },
 {
 "org": "크라우드웍스",
@@ -25439,7 +27494,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 337
+"id": 364
 },
 {
 "org": "크라우드웍스",
@@ -25509,7 +27564,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 338
+"id": 365
 },
 {
 "org": "크라우드웍스",
@@ -25602,7 +27657,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 339
+"id": 366
 },
 {
 "org": "크라우드웍스",
@@ -25678,7 +27733,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 340
+"id": 367
 },
 {
 "org": "크라우드웍스",
@@ -25759,7 +27814,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 341
+"id": 368
 },
 {
 "org": "크라우드웍스",
@@ -25842,7 +27897,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 342
+"id": 369
 },
 {
 "org": "크라우드웍스",
@@ -25924,7 +27979,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 343
+"id": 370
 },
 {
 "org": "크라우드웍스",
@@ -25998,7 +28053,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 344
+"id": 371
 },
 {
 "org": "크라우드웍스",
@@ -26068,7 +28123,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 345
+"id": 372
 },
 {
 "org": "크라우드웍스",
@@ -26139,7 +28194,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 346
+"id": 373
 },
 {
 "org": "크몽",
@@ -26211,7 +28266,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 347
+"id": 374
 },
 {
 "org": "크몽",
@@ -26289,7 +28344,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 348
+"id": 375
 },
 {
 "org": "크몽",
@@ -26362,7 +28417,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 349
+"id": 376
 },
 {
 "org": "키즈노트",
@@ -26442,7 +28497,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 350
+"id": 377
 },
 {
 "org": "키즈노트",
@@ -26525,7 +28580,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 351
+"id": 378
 },
 {
 "org": "톤28",
@@ -26610,7 +28665,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 352
+"id": 379
 },
 {
 "org": "톤28",
@@ -26692,7 +28747,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 353
+"id": 380
 },
 {
 "org": "톤28",
@@ -26759,7 +28814,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 354
+"id": 381
 },
 {
 "org": "톤28",
@@ -26822,7 +28877,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 355
+"id": 382
 },
 {
 "org": "톤28",
@@ -26885,7 +28940,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 356
+"id": 383
 },
 {
 "org": "페이워크",
@@ -26970,7 +29025,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 357
+"id": 384
 },
 {
 "org": "포트원",
@@ -27050,7 +29105,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 358
+"id": 385
 },
 {
 "org": "포트원",
@@ -27130,7 +29185,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 359
+"id": 386
 },
 {
 "org": "포트원",
@@ -27210,7 +29265,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 360
+"id": 387
 },
 {
 "org": "플라잎",
@@ -27280,7 +29335,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 361
+"id": 388
 },
 {
 "org": "플라잎",
@@ -27358,7 +29413,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 362
+"id": 389
 },
 {
 "org": "플라잎",
@@ -27434,7 +29489,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 363
+"id": 390
 },
 {
 "org": "피처링",
@@ -27518,7 +29573,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 364
+"id": 391
 },
 {
 "org": "피처링",
@@ -27602,7 +29657,7 @@
 ],
 "lang_cut_text": "",
 "dday": null,
-"id": 365
+"id": 392
 },
 {
 "org": "피처링",
@@ -27677,7 +29732,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 366
+"id": 393
 },
 {
 "org": "피처링",
@@ -27748,7 +29803,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 367
+"id": 394
 },
 {
 "org": "피처링",
@@ -27821,7 +29876,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 368
+"id": 395
 },
 {
 "org": "핀다",
@@ -27902,7 +29957,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 369
+"id": 396
 },
 {
 "org": "핀다",
@@ -27984,7 +30039,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 370
+"id": 397
 },
 {
 "org": "핀다",
@@ -28057,7 +30112,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 371
+"id": 398
 },
 {
 "org": "핀다",
@@ -28141,7 +30196,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 372
+"id": 399
 },
 {
 "org": "핀다",
@@ -28219,7 +30274,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 373
+"id": 400
 },
 {
 "org": "핀다",
@@ -28295,7 +30350,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 374
+"id": 401
 },
 {
 "org": "핀다",
@@ -28382,7 +30437,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 375
+"id": 402
 },
 {
 "org": "핀다",
@@ -28458,7 +30513,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 376
+"id": 403
 },
 {
 "org": "해줌",
@@ -28521,7 +30576,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 377
+"id": 404
 },
 {
 "org": "화이트큐브",
@@ -28604,7 +30659,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 378
+"id": 405
 },
 {
 "org": "화이트큐브",
@@ -28673,7 +30728,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 379
+"id": 406
 },
 {
 "org": "화이트큐브",
@@ -28753,7 +30808,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 380
+"id": 407
 },
 {
 "org": "화이트큐브",
@@ -28824,7 +30879,7 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 381
+"id": 408
 },
 {
 "org": "화이트큐브",
@@ -28894,6 +30949,6 @@
 "lang_cut_b": [],
 "lang_cut_text": "",
 "dday": null,
-"id": 382
+"id": 409
 }
 ]
